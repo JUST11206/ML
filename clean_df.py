@@ -1,7 +1,7 @@
 
-from sklearn.preprocessing import StandardScaler, MinMaxScaler 
-
+from sklearn.preprocessing import StandardScaler, MinMaxScaler
 from sklearn.model_selection import train_test_split
+from sklearn.linear_model import LinearRegression
 import pandas as pd
 
 data = {
@@ -10,48 +10,62 @@ data = {
 }
 
 df = pd.DataFrame(data)
-print("Original DataFrame:")
-print(df)
 
-#obkect creation for StandardScaler
+# print("Original DataFrame:")
+# print(df)
+
+# Create scaler objects
 standard_scaler = StandardScaler()
 minmax_scaler = MinMaxScaler()
-#convert the data into standard scaled data
+
+# Demonstrate scaling
 standard_scaled = standard_scaler.fit_transform(df)
 minmax_scaled = minmax_scaler.fit_transform(df)
 
+# print("\nStandard Scaled DataFrame:")
+# print(pd.DataFrame(standard_scaled, columns=df.columns))
 
-print("\nThis is scaled DataFrame\n")
-print(pd.DataFrame(standard_scaled, columns=["hours", "score"]))
-print(pd.DataFrame(minmax_scaled, columns = ["hours", "score"]))
+# print("\nMinMax Scaled DataFrame:")
+# print(pd.DataFrame(minmax_scaled, columns=df.columns))
 
-#divide data into training and testing data
-#42 is a default random state value used to split the data into training and testing data
-#.2 means 20% of data is used for testing and 80% of data is used for training
-#so basically we are splitting (divide) the data
-
+# Separate input and output
 x = df[["hours"]]
-y = df[["score"]]
+y = df["score"]
 
-#train_test_split() function is do split
-x_train, x_test, y_train, y_test = train_test_split(x, y, test_size=0.2, random_state=42)
+# Split data
+x_train, x_test, y_train, y_test = train_test_split(
+    x, y, test_size=0.2, random_state=42
+)
 
-print("Training Data:")
-print(x_train)
-print(y_train)
+# Create a separate scaler for model training
+scaler = StandardScaler()
 
-print("Testing Data:")
-print(x_test)
-print(y_test)
+# Scale training and testing inputs
+x_train_scaled = scaler.fit_transform(x_train)
+x_test_scaled = scaler.transform(x_test)
 
+# Create and train model
+model = LinearRegression()
+model.fit(x_train_scaled, y_train)
 
-# from sklearn.linear_model import LinearRegression
+# Test model on existing test data
+predictions = model.predict(x_test_scaled)
 
-# model = LinearRegression()
+# print("\nActual Scores:", y_test.values)
+# print("Predicted Scores:", predictions)
 
-# model.fit(x_train, y_train)
+# Take new input from user
+new_hours = float(input("\nEnter study hours: "))
 
-# predictions = model.predict(x_test)
+new_data = pd.DataFrame({
+    "hours": [new_hours]
+})
 
-# print("Actual score:", y_test.values)
-# print("Predicted score:", predictions)
+# Scale new input using the same scaler
+new_data_scaled = scaler.transform(new_data)
+
+# Predict score
+predicted_score = model.predict(new_data_scaled)
+
+print("Study Hours:", new_hours)
+print("Predicted Score:", predicted_score[0])
