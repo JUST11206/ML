@@ -9,7 +9,7 @@ model.fit(x, y)
 hours = input("Enter Study hours: ")
 
 result = model.predict([[float(hours)]])
-
+print("model_score:", model.score(x, y))
 if(result == 1):
     print("Predicted Result: Pass")
 else:
