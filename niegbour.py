@@ -14,7 +14,8 @@ model.fit(x,y)
 weight = float(input("Enter Weight of fruits in Gram:"))
 size = float(input("Enter size of fruits in CM :"))
 
-prediction = model.predict([[weight,size]])
+prediction = model.predict([[weight,size]])[0] # [0] -> = index of result 0 or 1
+#print(prediction)
 
 if(prediction == 0):
     print("This is a Apple")
