@@ -14,22 +14,10 @@ ________________________________________________________________________________
 Encode the Category data 
 """
 
-# print("Study Methods:", df["study_method"].unique())
-
-# print("Exam Difficulty:", df["exam_difficulty"].unique())
-
-# print("Internet Access:", df["internet_access"].unique())
-
-# print("Extracurricular:", df["extracurricular_activities"].unique())
-
 #creating opbject
 
 encoder = OneHotEncoder()
-
 e_data = encoder.fit_transform(df[["study_method", "exam_difficulty"]])
-# print(encoder.get_feature_names_out())
-# print(e_data)
-
 
 #Take both data and merge them sunig concanatation () 
 encoded_df = pd.DataFrame(e_data.toarray(),columns=encoder.get_feature_names_out())
@@ -64,11 +52,12 @@ print("\nStudy Methods:")
 print("Self-study, Coaching, Group study, Online course")
 
 study_method = input("Enter study method : ").strip()
-
+    
 print("\nExam Difficulty:")
 print("Easy, Medium, Hard")
 
 exam_difficulty = input("Enter exam difficulty : ").strip()
+
 
 
 # --------------------------------------------------
@@ -107,7 +96,7 @@ new_x = pd.concat([new_encoded_df, new_numeric_df], axis=1)
 
 prediction = model.predict(new_x)[0]
 
-prediction = np.clip(prediction, 0, 100)
+#prediction = np.clip(prediction, 0, 100)
 
 print("\n--------- PREDICTION RESULT ---------")
 
