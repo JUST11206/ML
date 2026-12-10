@@ -11,9 +11,6 @@ data = {
 
 df = pd.DataFrame(data)
 
-# print("Original DataFrame:")
-# print(df)
-
 # Create scaler objects
 standard_scaler = StandardScaler()
 minmax_scaler = MinMaxScaler()
