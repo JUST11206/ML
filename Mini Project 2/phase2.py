@@ -100,4 +100,4 @@ prediction = model.predict(new_x)[0]
 
 print("\n--------- PREDICTION RESULT ---------")
 
-print("Predicted Final Marks :", prediction)
+print("Predicted Final Marks :",prediction)
