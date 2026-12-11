@@ -14,5 +14,5 @@ data = {
 
 df = pd.DataFrame(data)
 
-scaled_data = StandardScaler()
+scaler = StandardScaler()
 
