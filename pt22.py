@@ -7,8 +7,12 @@ from sklearn.preprocessing import StandardScaler
 
 data = {
     'Name' : ["Aarushi","Ansh","Anas","Zoya","Saksham","Ayan"],
-    'Age' : [5,8,10,13,15,18],
-    'Spending' : [50,80,100,150,180,200]
+    'Income' : [5000,8000,10000,13000,15000,18000],
+    'Spending' : [50,80,100,150,180,200],
+    'Savings' : [1000,5000,8000,10000,13000,15000]
 }
 
 df = pd.DataFrame(data)
+
+scaled_data = StandardScaler()
+
