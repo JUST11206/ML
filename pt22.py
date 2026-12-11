@@ -15,4 +15,12 @@ data = {
 df = pd.DataFrame(data)
 
 scaler = StandardScaler()
+scaled_data = scaler.fit_transform(df)
 
+pca = PCA(n_components=2)
+pca_result = pca.fit_transform(scaled_data)
+
+pca_df = pd.DataFrame(pca_result,columns=['PCA1','PCA@'])
+
+explained_variance = pca.explained_variance_ratio_
+print("Variance captured by each PCA componext: ")
