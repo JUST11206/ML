@@ -11,3 +11,4 @@ data = {
     'Spending' : [50,80,100,150,180,200]
 }
 
+df = pd.DataFrame(data)
