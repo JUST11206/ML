@@ -6,7 +6,7 @@ from sklearn.preprocessing import StandardScaler
 
 
 data = {
-    'Name' : ["Aarushi","Ansh","Anas","Zoya","Saksham","Ayan"],
+    'Age' : [15,20,25,30,35,45],
     'Income' : [5000,8000,10000,13000,15000,18000],
     'Spending' : [50,80,100,150,180,200],
     'Savings' : [1000,5000,8000,10000,13000,15000]
@@ -24,3 +24,5 @@ pca_df = pd.DataFrame(pca_result,columns=['PCA1','PCA@'])
 
 explained_variance = pca.explained_variance_ratio_
 print("Variance captured by each PCA componext: ")
+print(np.round(explained_variance * 100,2))
+
