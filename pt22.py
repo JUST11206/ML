@@ -21,6 +21,7 @@ pca = PCA(n_components=2)
 pca_result = pca.fit_transform(scaled_data)
 
 pca_df = pd.DataFrame(pca_result,columns=['PCA1','PCA2'])
+print(pca_df)
 
 explained_variance = pca.explained_variance_ratio_
 print("Variance captured by each PCA componext: ")
@@ -33,3 +34,4 @@ plt.xlabel('PCA1 main label')
 plt.ylabel('PCA2 minor pattern')
 plt.grid(True)
 plt.show()
+
