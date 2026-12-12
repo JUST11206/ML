@@ -47,11 +47,11 @@ print(max)
 argmax = np.argmax(value) # ?
 print(argmax)
 
-# min = np.min(value)
-# print(min)
+min = np.min(value)
+print(min)
 
-# median = np.median(value)
-# print(median)
+median = np.median(value)
+print(median)
 
-# standard = np.std(value)
-# print(standard)
+standard = np.std(value)
+print(standard)
