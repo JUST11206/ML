@@ -57,10 +57,19 @@ name = input("Enter Student Name :")
 study = float(input("Study Time Per Day in hour:"))
 attd = float(input("Enter Attendence in percentage :"))
 asg = float(input("Enter Assignment Score in percentage :"))
-pys = float(input("Enter Previous Exam Score in percentage:"))
-sleep = float(input("Enter Sleep hour in Per Day :"))
+#pys = float(input("Enter Previous Exam Score in percentage:"))
+#sleep = float(input("Enter Sleep hour in Per Day :"))
 class_p = float(input("Enter Class Activity from 1 to 10 :"))
 stress = float(input("Enter Stress Level between 1 to 10 :"))
 
-new_student = pd.DataFrame([["study","attd","asg","pys","sleep","class_p","stress"]])
-print(new_student[[study]])[0]
+new_x = pd.DataFrame([{
+    "study_hours_per_day": study,
+    "attendance_percent": attd,
+    "assignment_score": asg,
+    "class_participation": class_p,
+    "stress_level": stress
+}])
+#Learns from user data
+scaled_new = scalor.transform(new_x)
+res = model.predict(scaled_new)[0]
+print(f"{name} predicted score: {res:.2f}")
