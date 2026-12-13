@@ -15,17 +15,30 @@ y = df["final_exam_score"]
 # print(y.head())
 # print(x.head())
 
-#scaled data to better prediction
-#object or machine creating #we use fit_transform() to scaled data
-scalor = StandardScaler()
 
-scaled_data = scalor.fit_transform(x,y)  
-
-print(scaled_data)
+# print(scaled_data)
 
 x_train , x_test ,y_train,y_test = train_test_split(x,y,test_size=0.2,random_state=42)
 
 # print(x_train.head())
 # print(x_test.head())
 
+#scaled data to better prediction
+#object or machine creating #we use fit_transform() to scaled data
+scalor = StandardScaler()
 
+scaled_data_x_train = scalor.fit_transform(x_train)
+scaled_data_x_test = scalor.transform(x_test)
+print(scaled_data_x_train)
+print(scaled_data_x_test)
+
+
+
+#Creating machine or object 
+model = LinearRegression()
+
+
+#trains the model
+model.fit(x_train,y_train)
+
+#predict the new user 
