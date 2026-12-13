@@ -17,8 +17,6 @@ x = df[["study_hours_per_day","attendance_percent","assignment_score","previous_
 y = df["final_exam_score"]
 # print(y.head())
 # print(x.head())
-
-
 # print(scaled_data)
 
 x_train , x_test ,y_train,y_test = train_test_split(x,y,test_size=0.2,random_state=42)
