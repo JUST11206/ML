@@ -4,13 +4,15 @@ from sklearn.preprocessing import StandardScaler
 from sklearn.model_selection import train_test_split
 from sklearn.linear_model import LinearRegression
 from sklearn.metrics import mean_absolute_error,mean_squared_error,r2_score
+from sklearn.preprocessing import OneHotEncoder
+
 #Data read
 data = pd.read_csv('Major Project/dataset.csv')
 
 df = pd.DataFrame(data)
 df.dropna(inplace=True)  #remove null value using pandas func()
 
-x = df[["study_hours_per_day","attendance_percent","assignment_score","class_participation","stress_level"]]
+x = df[["study_hours_per_day","attendance_percent","assignment_score","previous_exam_score", "sleep_hours_per_day" ,"class_participation","stress_level"]]
 
 y = df["final_exam_score"]
 # print(y.head())
@@ -53,23 +55,32 @@ print("R2 Score:", r2_score(y_test, pred) *100) #in percentage
 
 #predict the new user 
 #Take input from users 
-name = input("Enter Student Name :")
-study = float(input("Study Time Per Day in hour:"))
-attd = float(input("Enter Attendence in percentage :"))
-asg = float(input("Enter Assignment Score in percentage :"))
-#pys = float(input("Enter Previous Exam Score in percentage:"))
-#sleep = float(input("Enter Sleep hour in Per Day :"))
-class_p = float(input("Enter Class Activity from 1 to 10 :"))
-stress = float(input("Enter Stress Level between 1 to 10 :"))
+# name = input("Enter Student Name :")
+# study = float(input("Study Time Per Day in hour:"))
+# attd = float(input("Enter Attendence in percentage :"))
+# asg = float(input("Enter Assignment Score in percentage :"))
+# pys = float(input("Enter Previous Exam Score in percentage:"))
+# sleep = float(input("Enter Sleep hour in Per Day :"))
+# class_p = float(input("Enter Class Activity from 1 to 10 :"))
+# stress = float(input("Enter Stress Level between 1 to 10 :"))
 
-new_x = pd.DataFrame([{
-    "study_hours_per_day": study,
-    "attendance_percent": attd,
-    "assignment_score": asg,
-    "class_participation": class_p,
-    "stress_level": stress
-}])
-#Learns from user data
-scaled_new = scalor.transform(new_x)
-res = model.predict(scaled_new)[0]
-print(f"{name} predicted score: {res:.2f}")
+# new_x = pd.DataFrame([{
+#     "study_hours_per_day": study,
+#     "attendance_percent": attd,
+#     "assignment_score": asg,
+#     "previous_exam_score" : pys,
+#     "sleep_hours_per_day" : sleep,
+#     "class_participation": class_p,
+#     "stress_level": stress
+# }])
+# #Learns from user data
+# scaled_new = scalor.transform(new_x)
+# res = model.predict(scaled_new)[0]
+# print(f"{name} predicted score: {res:.2f}")
+
+#now we will trains again model using category or other columns 
+#Encoder machine or object
+c_df = df[["internet_access","study_method","exam_difficulty","extracurricular_activity","parent_support","school_type"]]  #6 columns
+encoder = OneHotEncoder()
+e_data = encoder.fit_transform(c_df)
+encoded_df = pd.DataFrame(e_data.toarray(),columns=encoder.get_feature_names_out())
