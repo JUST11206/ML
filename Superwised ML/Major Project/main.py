@@ -1,20 +1,31 @@
 import pandas as pd
 import numpy as np
+from sklearn.preprocessing import StandardScaler
 from sklearn.model_selection import train_test_split
 from sklearn.linear_model import LinearRegression
 #Data read
 data = pd.read_csv('Major Project/dataset.csv')
 
 df = pd.DataFrame(data)
-new_df = df.dropna()
+df.dropna(inplace=True)  #remove null value using pandas func()
 
 x = df[["study_hours_per_day","attendance_percent","assignment_score","class_participation","stress_level"]]
 
-y = df[["final_exam_score"]]
-print(y.head())
-print(x.head())
+y = df["final_exam_score"]
+# print(y.head())
+# print(x.head())
+
+#scaled data to better prediction
+#object or machine creating #we use fit_transform() to scaled data
+scalor = StandardScaler()
+
+scaled_data = scalor.fit_transform(x,y)  
+
+print(scaled_data)
 
 x_train , x_test ,y_train,y_test = train_test_split(x,y,test_size=0.2,random_state=42)
 
-print(x_train.head())
-print(x_test.head())
+# print(x_train.head())
+# print(x_test.head())
+
+
