@@ -3,6 +3,7 @@ import numpy as np
 from sklearn.preprocessing import StandardScaler
 from sklearn.model_selection import train_test_split
 from sklearn.linear_model import LinearRegression
+from sklearn.metrics import mean_absolute_error,mean_squared_error,r2_score
 #Data read
 data = pd.read_csv('Major Project/dataset.csv')
 
@@ -29,8 +30,8 @@ scalor = StandardScaler()
 
 scaled_data_x_train = scalor.fit_transform(x_train)
 scaled_data_x_test = scalor.transform(x_test)
-print(scaled_data_x_train)
-print(scaled_data_x_test)
+# print(scaled_data_x_train)
+# print(scaled_data_x_test)
 
 
 
@@ -39,6 +40,10 @@ model = LinearRegression()
 
 
 #trains the model
-model.fit(x_train,y_train)
+model.fit(scaled_data_x_train,y_train)
+pred = model.predict(scaled_data_x_test)
+# print(pred)
+
+#Model Info
 
 #predict the new user 
