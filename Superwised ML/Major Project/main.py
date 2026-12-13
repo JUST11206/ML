@@ -5,7 +5,7 @@ from sklearn.model_selection import train_test_split
 from sklearn.linear_model import LinearRegression
 from sklearn.metrics import mean_absolute_error,mean_squared_error,r2_score
 from sklearn.preprocessing import OneHotEncoder
-
+from scipy.sparse import hstack
 #Data read
 data = pd.read_csv('Major Project/dataset.csv')
 
@@ -135,31 +135,19 @@ encoded_train = encoder.fit_transform(c_train)
 encoded_test = encoder.transform(c_test)
 
 
-# ==========================================
-# NEW: Combine numerical + categorical data
-# ==========================================
-
-from scipy.sparse import hstack
-
 x_train_final = hstack([num_train, encoded_train])
 x_test_final = hstack([num_test, encoded_test])
 
-
-# Check shapes -- #shape us used for result in tuple form  e.g - (1,2,3)
-print("Training X:", x_train_final.shape) 
-print("Testing X:", x_test_final.shape)
-print("Training Y:", y_train.shape)
-print("Testing Y:", y_test.shape)
-
-
-# ==========================================
-# CHANGED: Train model using combined data
-# ==========================================
 
 # model = LinearRegression()
 
 model.fit(x_train_final, y_train)
 
 pred = model.predict(x_test_final)
-print(pred)
+# print(pred)
 
+#Model Info
+print("MAE:", mean_absolute_error(y_test, pred))
+print("MSE:", mean_squared_error(y_test, pred))
+print("RMSE:", np.sqrt(mean_squared_error(y_test, pred)))
+print("R2 Score:", r2_score(y_test, pred) *100)
