@@ -45,5 +45,8 @@ pred = model.predict(scaled_data_x_test)
 # print(pred)
 
 #Model Info
-
+print("MAE:", mean_absolute_error(y_test, pred))
+print("MSE:", mean_squared_error(y_test, pred))
+print("RMSE:", np.sqrt(mean_squared_error(y_test, pred)))
+print("R2 Score:", r2_score(y_test, pred) *100) #in percentage
 #predict the new user 
