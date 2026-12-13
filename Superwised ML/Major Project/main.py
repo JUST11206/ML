@@ -80,6 +80,10 @@ pred = model.predict(scaled_data_x_test)
 
 #now we will trains again model using category or other columns 
 #Encoder machine or object
+
+#new DATASETS
+
+
 numeric_columns = [
     "study_hours_per_day",
     "attendance_percent",
@@ -90,10 +94,6 @@ numeric_columns = [
     "stress_level"
 ]
 
-num_train = scalor.fit_transform(x_train[numeric_columns])
-num_test = scalor.transform(x_test[numeric_columns])
-
-
 categorical_columns = [
     "internet_access",
     "study_method",
@@ -103,22 +103,63 @@ categorical_columns = [
     "school_type"
 ]
 
+#new datasets now whole sheet working columns 
+x = df[numeric_columns + categorical_columns]
 
-#Split category data
+y = df["final_exam_score"]
+
+
+# Train-test split
+x_train, x_test, y_train, y_test = train_test_split(
+    x, y, test_size=0.2, random_state=42
+)
+
+#split data
 c_train = x_train[categorical_columns]
 c_test = x_test[categorical_columns]
 
-encoder = OneHotEncoder(handle_unknown="ignore") #does not seen test data during trains
+#data scaling 
+num_train = scalor.fit_transform(x_train[numeric_columns])
+num_test = scalor.transform(x_test[numeric_columns])
+
+
+"""
+# ==========================================
+# NEW: Categorical data encoding
+# ==========================================
+
+"""
+encoder = OneHotEncoder(handle_unknown="ignore")
 
 encoded_train = encoder.fit_transform(c_train)
 encoded_test = encoder.transform(c_test)
 
+
+# ==========================================
+# NEW: Combine numerical + categorical data
+# ==========================================
+
 from scipy.sparse import hstack
 
-x_train_final = hstack([num_train,c_train])
-x_test_final = hstack([num_test,c_test])
+x_train_final = hstack([num_train, encoded_train])
+x_test_final = hstack([num_test, encoded_test])
 
-print(x_train_final.shape)
-print(x_test_final.shape)
-print(y_train.shape)
-print(y_test.shape)
+
+# Check shapes -- #shape us used for result in tuple form  e.g - (1,2,3)
+print("Training X:", x_train_final.shape) 
+print("Testing X:", x_test_final.shape)
+print("Training Y:", y_train.shape)
+print("Testing Y:", y_test.shape)
+
+
+# ==========================================
+# CHANGED: Train model using combined data
+# ==========================================
+
+# model = LinearRegression()
+
+model.fit(x_train_final, y_train)
+
+pred = model.predict(x_test_final)
+print(pred)
+
