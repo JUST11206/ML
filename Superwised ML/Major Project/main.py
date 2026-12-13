@@ -47,11 +47,11 @@ model.fit(scaled_data_x_train,y_train)
 pred = model.predict(scaled_data_x_test)
 # print(pred)
 
-#Model Info
-print("MAE:", mean_absolute_error(y_test, pred))
-print("MSE:", mean_squared_error(y_test, pred))
-print("RMSE:", np.sqrt(mean_squared_error(y_test, pred)))
-print("R2 Score:", r2_score(y_test, pred) *100) #in percentage
+# #Model Info
+# print("MAE:", mean_absolute_error(y_test, pred))
+# print("MSE:", mean_squared_error(y_test, pred))
+# print("RMSE:", np.sqrt(mean_squared_error(y_test, pred)))
+# print("R2 Score:", r2_score(y_test, pred) *100) #in percentage
 
 #predict the new user 
 #Take input from users 
@@ -80,7 +80,45 @@ print("R2 Score:", r2_score(y_test, pred) *100) #in percentage
 
 #now we will trains again model using category or other columns 
 #Encoder machine or object
-c_df = df[["internet_access","study_method","exam_difficulty","extracurricular_activity","parent_support","school_type"]]  #6 columns
-encoder = OneHotEncoder()
-e_data = encoder.fit_transform(c_df)
-encoded_df = pd.DataFrame(e_data.toarray(),columns=encoder.get_feature_names_out())
+numeric_columns = [
+    "study_hours_per_day",
+    "attendance_percent",
+    "assignment_score",
+    "previous_exam_score",
+    "sleep_hours_per_day",
+    "class_participation",
+    "stress_level"
+]
+
+num_train = scalor.fit_transform(x_train[numeric_columns])
+num_test = scalor.transform(x_test[numeric_columns])
+
+
+categorical_columns = [
+    "internet_access",
+    "study_method",
+    "exam_difficulty",
+    "extracurricular_activity",
+    "parent_support",
+    "school_type"
+]
+
+
+#Split category data
+c_train = x_train[categorical_columns]
+c_test = x_test[categorical_columns]
+
+encoder = OneHotEncoder(handle_unknown="ignore") #does not seen test data during trains
+
+encoded_train = encoder.fit_transform(c_train)
+encoded_test = encoder.transform(c_test)
+
+from scipy.sparse import hstack
+
+x_train_final = hstack([num_train,c_train])
+x_test_final = hstack([num_test,c_test])
+
+print(x_train_final.shape)
+print(x_test_final.shape)
+print(y_train.shape)
+print(y_test.shape)
