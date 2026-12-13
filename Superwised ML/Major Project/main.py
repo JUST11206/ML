@@ -36,6 +36,7 @@ scaled_data_x_test = scalor.transform(x_test)
 
 
 #Creating machine or object 
+#Linear Regresssion ALgo
 model = LinearRegression()
 
 
@@ -49,4 +50,17 @@ print("MAE:", mean_absolute_error(y_test, pred))
 print("MSE:", mean_squared_error(y_test, pred))
 print("RMSE:", np.sqrt(mean_squared_error(y_test, pred)))
 print("R2 Score:", r2_score(y_test, pred) *100) #in percentage
+
 #predict the new user 
+#Take input from users 
+name = input("Enter Student Name :")
+study = float(input("Study Time Per Day in hour:"))
+attd = float(input("Enter Attendence in percentage :"))
+asg = float(input("Enter Assignment Score in percentage :"))
+pys = float(input("Enter Previous Exam Score in percentage:"))
+sleep = float(input("Enter Sleep hour in Per Day :"))
+class_p = float(input("Enter Class Activity from 1 to 10 :"))
+stress = float(input("Enter Stress Level between 1 to 10 :"))
+
+new_student = pd.DataFrame([["study","attd","asg","pys","sleep","class_p","stress"]])
+print(new_student[[study]])[0]
