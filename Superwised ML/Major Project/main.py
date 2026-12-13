@@ -1,7 +1,7 @@
 import pandas as pd
+import numpy as np
 
 data = pd.read_csv('Major Project/dataset.csv')
 
 df = pd.DataFrame(data)
-print(df)
-print(df[["study_hours_per_day","final_exam_score"]])
+print(df.dropna())
