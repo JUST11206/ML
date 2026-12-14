@@ -87,11 +87,11 @@ x_train_final = hstack([num_train, encoded_train])
 x_test_final = hstack([num_test, encoded_test])
 
 
-# Check shapes
-print("Training X:", x_train_final.shape)
-print("Testing X:", x_test_final.shape)
-print("Training Y:", y_train.shape)
-print("Testing Y:", y_test.shape)
+# # Check shapes
+# print("Training X:", x_train_final.shape)
+# print("Testing X:", x_test_final.shape)
+# print("Training Y:", y_train.shape)
+# print("Testing Y:", y_test.shape)
 
 
 # ==========================================

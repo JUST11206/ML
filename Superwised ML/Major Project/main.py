@@ -51,6 +51,8 @@ pred = model.predict(scaled_data_x_test)
 # print("RMSE:", np.sqrt(mean_squared_error(y_test, pred)))
 # print("R2 Score:", r2_score(y_test, pred) *100) #in percentage
 
+"""
+
 #predict the new user 
 #Take input from users 
 # name = input("Enter Student Name :")
@@ -75,12 +77,14 @@ pred = model.predict(scaled_data_x_test)
 # scaled_new = scalor.transform(new_x)
 # res = model.predict(scaled_new)[0]
 # print(f"{name} predicted score: {res:.2f}")
+"""
 
+"""
 #now we will trains again model using category or other columns 
 #Encoder machine or object
 
 #new DATASETS
-
+"""
 
 numeric_columns = [
     "study_hours_per_day",
@@ -144,8 +148,48 @@ model.fit(x_train_final, y_train)
 pred = model.predict(x_test_final)
 # print(pred)
 
-#Model Info
-print("MAE:", mean_absolute_error(y_test, pred))
-print("MSE:", mean_squared_error(y_test, pred))
-print("RMSE:", np.sqrt(mean_squared_error(y_test, pred)))
-print("R2 Score:", r2_score(y_test, pred) *100)
+# #Model Info
+# print("MAE:", mean_absolute_error(y_test, pred))
+# print("MSE:", mean_squared_error(y_test, pred))
+# print("RMSE:", np.sqrt(mean_squared_error(y_test, pred)))
+# print("R2 Score:", r2_score(y_test, pred) *100)
+
+"""
+Another Algo of ML
+Logistic regression
+"""
+
+from sklearn.linear_model import LogisticRegression
+from sklearn.metrics import accuracy_score, confusion_matrix, classification_report
+
+y_class = df["pass_status"]
+
+x_train, x_test, y_train, y_test = train_test_split(
+    x, y_class, test_size=0.2, random_state=42
+)
+
+c_train = x_train[categorical_columns]
+c_test = x_test[categorical_columns]
+ 
+num_train = scalor.fit_transform(x_train[numeric_columns])
+num_test = scalor.transform(x_test[numeric_columns])
+
+encoded_train = encoder.fit_transform(c_train)
+encoded_test = encoder.transform(c_test)
+
+x_train_final = hstack([num_train, encoded_train])
+x_test_final = hstack([num_test, encoded_test])
+
+model1 = LogisticRegression(max_iter=1000)
+
+model1.fit(x_train_final, y_train)
+
+pred_class = model1.predict(x_test_final)
+
+print("Accuracy:", accuracy_score(y_test, pred_class))
+print("Confusion Matrix:\n", confusion_matrix(y_test, pred_class))
+print("Report:\n", classification_report(y_test, pred_class))
+
+#Logistic REgression
+#WE use final x_Test as a x
+#and pass status as a Y 
