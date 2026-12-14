@@ -160,7 +160,7 @@ Logistic regression
 """
 
 from sklearn.linear_model import LogisticRegression
-from sklearn.metrics import accuracy_score, confusion_matrix, classification_report
+from sklearn.metrics import accuracy_score
 
 y_class = df["pass_status"]
 
@@ -191,27 +191,39 @@ pred_class = model1.predict(x_test_final)
 #WE use final x_Test as a x
 """
 
-# Predict Pass or Fail for a New Student
+# # Predict Pass or Fail for a New Student
 
-name = input("Enter Student Name: ")
+# name = input("Enter Student Name: ")
 
-study = float(input("Study Hours Per Day: "))
-attd = float(input("Attendance Percentage: "))
-asg = float(input("Assignment Score: "))
-pys = float(input("Previous Exam Score: "))
-sleep = float(input("Sleep Hours Per Day: "))
-class_p = float(input("Class Participation (0-10): "))
-stress = float(input("Stress Level (1-10): "))
+# study = float(input("Study Hours Per Day: "))
+# attd = float(input("Attendance Percentage: "))
+# asg = float(input("Assignment Score: "))
+# pys = float(input("Previous Exam Score: "))
+# sleep = float(input("Sleep Hours Per Day: "))
+# class_p = float(input("Class Participation (0-10): "))
+# stress = float(input("Stress Level (1-10): "))
 
-internet = input("Internet Access (Yes/No): ")
-method = input("Study Method: ")
-difficulty = input("Exam Difficulty: ")
-activity = input("Extracurricular Activity (Yes/No): ")
-support = input("Parent Support: ")
-school = input("School Type: ")
+# internet = input("Internet Access (Yes/No): ")
+# method = input("Study Method: ")
+# difficulty = input("Exam Difficulty: ")
+# activity = input("Extracurricular Activity (Yes/No): ")
+# support = input("Parent Support: ")
+# school = input("School Type: ")
 
 
-# Prediction
-result = model1.predict(x_train_final)[0]
+# # Prediction
+# result = model1.predict(x_train_final)[0]
 
-print(f"{name} Predicted Result: {result}")
+# print(f"{name} Predicted Result: {result}")
+
+from sklearn.tree import DecisionTreeClassifier
+
+model2 = DecisionTreeClassifier()
+
+model2.fit(x_train_final,y_train)
+res = model2.predict(x_test_final)
+print(res)
+from sklearn.metrics import confusion_matrix,classification_report
+print("Accuracy:", accuracy_score(y_test, res))
+print("Confusion Matrix:\n", confusion_matrix(y_test, res))
+print("Report:\n", classification_report(y_test, res))
