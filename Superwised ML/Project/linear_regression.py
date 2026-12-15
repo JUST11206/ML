@@ -2,19 +2,23 @@ from common import load_data,split_data,preprocess_data , numeric_columns,catego
 from sklearn.linear_model import LinearRegression
 from evaluation import regression_metrics
 
-df = load_data()
+def train_model():
 
-x = df[numeric_columns + categorical_columns]
-y = df["final_exam_score"]
+    df = load_data()
 
-x_train,x_test,y_train,y_test = split_data(x,y)
+    X = df[numeric_columns + categorical_columns]
+    y = df["final_exam_score"]
 
-x_train_final,x_test_final = preprocess_data(x_train,x_test)
-model = LinearRegression()
+    x_train, x_test, y_train, y_test = split_data(X, y)
 
-model.fit(x_train_final,y_train)
+    x_train_final, x_test_final, scalor, encoder = preprocess_data(x_train, x_test)
 
-y_pred = model.predict(x_test_final)
-#print(y_pred)
+    model = LinearRegression()
 
-regression_metrics(y_test, y_pred)
+    model.fit(x_train_final, y_train)
+
+    y_pred = model.predict(x_test_final)
+
+    regression_metrics(y_test, y_pred)
+
+    return model, scalor, encoder
