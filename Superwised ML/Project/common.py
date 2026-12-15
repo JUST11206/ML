@@ -1,5 +1,5 @@
 import pandas as pd
-
+from sklearn.model_selection import train_test_split
 
 numeric_columns = [
     "study_hours_per_day",
@@ -25,3 +25,5 @@ def load_data():
     df.dropna(inplace=True)
     return df
 
+def split_data(x,y):
+    return train_test_split(x,y,test_size=0.2,random_state=42)
