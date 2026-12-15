@@ -38,10 +38,10 @@ def preprocess_data(x_train,x_test):
 
     encoder = OneHotEncoder(handle_unknown="ignore")
 
-    cat_train = encoder.fit_transform(cat_train[categorical_columns])
-    cat_test = encoder.transform(cat_test[categorical_columns])
+    cat_train = encoder.fit_transform(x_train[categorical_columns])
+    cat_test = encoder.transform(x_test[categorical_columns])
 
-    x_train_final = hstack[num_train,cat_train]
-    x_test_final = hstack[num_test,cat_test]
+    x_train_final = hstack([num_train,cat_train])
+    x_test_final = hstack([num_test,cat_test])
 
     return x_train_final,x_test_final
