@@ -1,0 +1,27 @@
+import pandas as pd
+
+
+numeric_columns = [
+    "study_hours_per_day",
+    "attendance_percent",
+    "assignment_score",
+    "previous_exam_score",
+    "sleep_hours_per_day",
+    "class_participation",
+    "stress_level"
+]
+
+categorical_columns = [
+    "internet_access",
+    "study_method",
+    "exam_difficulty",
+    "extracurricular_activity",
+    "parent_support",
+    "school_type"
+]
+
+def load_data():
+    df = pd.read_csv('Major Project/dataset.csv')
+    df.dropna(inplace=True)
+    return df
+
