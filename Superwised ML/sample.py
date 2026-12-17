@@ -13,7 +13,7 @@ data = {
 
 #create dataframe using DataFrame()
 df = pd.DataFrame(data)
-# print(df)
+
 
 #drop empty value columns 
 drop_df = df.dropna()
