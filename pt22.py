@@ -23,9 +23,9 @@ pca_result = pca.fit_transform(scaled_data)
 pca_df = pd.DataFrame(pca_result,columns=['PCA1','PCA2'])
 print(pca_df)
 
-explained_variance = pca.explained_variance_ratio_
-print("Variance captured by each PCA componext: ")
-print(np.round(explained_variance * 100,2))
+# explained_variance = pca.explained_variance_ratio_
+# print("Variance captured by each PCA componext: ")
+# print(np.round(explained_variance * 100,2))
 
 plt.figure(figsize=(8,6))
 plt.scatter(pca_df['PCA1'],pca_df['PCA2'],color='black', s=80)
