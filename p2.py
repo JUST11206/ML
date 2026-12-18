@@ -20,7 +20,7 @@ df['Group'] = model.fit_predict(x)
 print(df)
 
 
-#Visualize using matplotlib ?
+# #Visualize using matplotlib ?
 
 plt.figure(figsize=(6,5))
 for group in df['Group'].unique():
