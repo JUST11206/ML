@@ -1,11 +1,11 @@
 import pandas as pd
-import matplotlib.pyplot as plt
-#import seaborn as sns
+#import matplotlib.pyplot as plt
+from sklearn.cluster import KMeans
 data = pd.read_csv('Unsuperwised ML/practice.csv')
 df = pd.DataFrame(data)
 #print(df.head())
-plt.figure(figsize=(6,4))
-plt.scatter(df["annual_income"],df["spending_score"])
-plt.xlabel('Annual Income')
-plt.ylabel('Spending Score')
-plt.show()
+
+model = KMeans(n_clusters=5,random_state=42,n_init=10)
+df['Group'] =  model.fit_predict(df)
+
+print(df)
