@@ -1,7 +1,12 @@
+import numpy as np
 import pandas as pd
 import matplotlib.pyplot as plt
 from sklearn.cluster import KMeans
 from sklearn.preprocessing import StandardScaler
+from sklearn.decomposition import PCA
+
+
+
 data = pd.read_csv('Unsuperwised ML/practice.csv')
 df = pd.DataFrame(data)
 #print(df.head())
@@ -9,6 +14,10 @@ df = pd.DataFrame(data)
 scalor = StandardScaler()
 sccaled_data = scalor.fit_transform(df)
 #print(sccaled_data)
+
+pca = PCA()
+res = pca.fit(sccaled_data)
+print(pca.explained_variance_ratio_)
 
 
 
