@@ -33,7 +33,13 @@ pca_x =  pca.fit_transform(sccaled_data)
 
 #create pca output convert into df to work further 
 pca_df = pd.DataFrame(pca_x , columns= ['PCA1' ,'PCA2'])
-#print(pca_df.head())
+print(pca_df.head())
 
+temp = []
+for i in range(1,11):
+    model = KMeans(n_clusters=i,random_state=42,n_init=10)
+    model.fit(pca_df)
+    temp.append(model.inertia_)  #insertia is a predefine attribute in sk-learn to store better result
 
+ 
 
