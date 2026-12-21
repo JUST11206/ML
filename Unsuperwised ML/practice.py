@@ -24,7 +24,7 @@ for i in range(1, 11):
 
     model.fit(df)
 
-    wcss.append(model.inertia_)
+    wcss.append(model.inertia_) #inertia_ is a predefine word for better number of cluster 
 
 # Plot the elbow graph
 plt.plot(range(1, 11), wcss, marker='o')
