@@ -32,28 +32,8 @@ pca_x =  pca.fit_transform(sccaled_data)
 #print(pca_x.shape)  #1000 -->rows , 2 --> columns --> (1000,2)
 
 #create pca output convert into df to work further 
+pca_df = pd.DataFrame(pca_x , columns= ['PCA1' ,'PCA2'])
+#print(pca_df.head())
 
 
-wcss = []  #why we take a list ?
- 
-# Try different numbers of clusters
-for i in range(1, 11):
-
-    model = KMeans(
-        n_clusters=i,
-        random_state=42,
-        n_init=10
-    )
-
-    model.fit(df)
-
-    wcss.append(model.inertia_) #inertia_ is a predefine word for better number of cluster 
-
-# # Plot the elbow graph
-# plt.plot(range(1, 11), wcss, marker='o')
-
-# plt.title('Elbow Method')
-# plt.xlabel('Number of Clusters')
-# plt.ylabel('WCSS')
-# plt.show()
 
