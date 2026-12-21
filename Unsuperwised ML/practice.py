@@ -6,25 +6,31 @@ data = pd.read_csv('Unsuperwised ML/practice.csv')
 df = pd.DataFrame(data)
 #print(df.head())
 
+scalor = StandardScaler()
+sccaled_data = scalor.fit_transform(df)
+#print(sccaled_data)
+
+
+
 # model = KMeans(n_clusters=5,random_state=42,n_init=10)
 # df['Group'] =  model.fit_predict(df)
 
 # print(df)
 
-wcss = []
+# wcss = []
 
-# Try different numbers of clusters
-for i in range(1, 11):
+# # Try different numbers of clusters
+# for i in range(1, 11):
 
-    model = KMeans(
-        n_clusters=i,
-        random_state=42,
-        n_init=10
-    )
+#     model = KMeans(
+#         n_clusters=i,
+#         random_state=42,
+#         n_init=10
+#     )
 
-    model.fit(df)
+#     model.fit(df)
 
-    wcss.append(model.inertia_) #inertia_ is a predefine word for better number of cluster 
+#     wcss.append(model.inertia_) #inertia_ is a predefine word for better number of cluster 
 
 # # Plot the elbow graph
 # plt.plot(range(1, 11), wcss, marker='o')
@@ -34,6 +40,3 @@ for i in range(1, 11):
 # plt.ylabel('WCSS')
 # plt.show()
 
-scalor = StandardScaler()
-sccaled_data = scalor.fit_transform(df)
-print(sccaled_data)
