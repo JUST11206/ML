@@ -1,7 +1,7 @@
 import pandas as pd
 import matplotlib.pyplot as plt
 from sklearn.cluster import KMeans
-
+from sklearn.preprocessing import StandardScaler
 data = pd.read_csv('Unsuperwised ML/practice.csv')
 df = pd.DataFrame(data)
 #print(df.head())
@@ -26,10 +26,14 @@ for i in range(1, 11):
 
     wcss.append(model.inertia_) #inertia_ is a predefine word for better number of cluster 
 
-# Plot the elbow graph
-plt.plot(range(1, 11), wcss, marker='o')
+# # Plot the elbow graph
+# plt.plot(range(1, 11), wcss, marker='o')
 
-plt.title('Elbow Method')
-plt.xlabel('Number of Clusters')
-plt.ylabel('WCSS')
-plt.show()
+# plt.title('Elbow Method')
+# plt.xlabel('Number of Clusters')
+# plt.ylabel('WCSS')
+# plt.show()
+
+scalor = StandardScaler()
+sccaled_data = scalor.fit_transform(df)
+print(sccaled_data)
