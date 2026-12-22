@@ -35,20 +35,30 @@ pca_x =  pca.fit_transform(sccaled_data)
 pca_df = pd.DataFrame(pca_x , columns= ['PCA1' ,'PCA2'])
 #print(pca_df.head())
 
-temp = []
-for i in range(1,11):
-    model = KMeans(n_clusters=i,random_state=42,n_init=10)
-    model.fit(pca_df)
-    temp.append(model.inertia_)  #insertia is a predefine attribute in sk-learn to store better result
+# temp = []
+# for i in range(1,11):
+#     model = KMeans(n_clusters=i,random_state=42,n_init=10)
+#     model.fit(pca_df)
+#     temp.append(model.inertia_)  #insertia is a predefine attribute in sk-learn to store better result
 
-plt.figure(figsize = (7,6))
-plt.plot(range(1,11),temp,marker = 'o')
-plt.title('Elbow graph')
-plt.xlabel('Number of Cluster')
-plt.ylabel('CCSW')
-plt.show()
+# plt.figure(figsize = (7,6))
+# plt.plot(range(1,11),temp,marker = 'o')
+# plt.title('Elbow graph')
+# plt.xlabel('Number of Cluster')
+# plt.ylabel('CCSW')
+# plt.show()
 
 df_pca_x = pca_df[['PCA1','PCA2']]
 model = KMeans(n_clusters=4 , random_state=42,n_init=10)
 pca_df['Cluster'] =  model.fit_predict(df_pca_x)
-print(pca_df)
+# print(pca_df)
+
+centroid = model.cluster_centers_
+# print(centroid)
+
+plt.scatter(pca_df['PCA1'],pca_df['PCA2'], c=pca_df['Cluster'],cmap='viridis') #here is add c ans cmap ?
+plt.scatter(centroid[:, 0],centroid[:, 1],color='red',marker='X',s=200,label='Centroids') #here for the change color
+plt.xlabel('PCA1')
+plt.ylabel('PCA2')
+plt.title('Scattor plot')
+plt.show()
