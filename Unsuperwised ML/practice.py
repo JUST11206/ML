@@ -33,7 +33,7 @@ pca_x =  pca.fit_transform(sccaled_data)
 
 #create pca output convert into df to work further 
 pca_df = pd.DataFrame(pca_x , columns= ['PCA1' ,'PCA2'])
-print(pca_df.head())
+#print(pca_df.head())
 
 temp = []
 for i in range(1,11):
@@ -41,5 +41,14 @@ for i in range(1,11):
     model.fit(pca_df)
     temp.append(model.inertia_)  #insertia is a predefine attribute in sk-learn to store better result
 
- 
+plt.figure(figsize = (7,6))
+plt.plot(range(1,11),temp,marker = 'o')
+plt.title('Elbow graph')
+plt.xlabel('Number of Cluster')
+plt.ylabel('CCSW')
+plt.show()
 
+df_pca_x = pca_df[['PCA1','PCA2']]
+model = KMeans(n_clusters=4 , random_state=42,n_init=10)
+pca_df['Cluster'] =  model.fit_predict(df_pca_x)
+print(pca_df)
