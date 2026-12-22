@@ -1,3 +1,9 @@
+"""
+In this project we csn predict is that user can purchased or not 
+base of the there age and salary 
+we use logistic regression 
+currently this is a basic we improve this further
+"""
 import pandas as pd
 from sklearn.preprocessing import StandardScaler
 from sklearn.model_selection import train_test_split
@@ -11,7 +17,7 @@ print(df.info())
 
 
 x = pd.DataFrame(df[['Age' ,'Salary']])
-y = pd.DataFrame(df['Purchased'])
+y = df['Purchased']
 
 x_train , x_test , y_train , y_test = train_test_split(x,y,random_state=42,test_size=0.2)
 
@@ -35,7 +41,11 @@ new_data = pd.DataFrame({
     'Salary': [salary]
 })
 
-print(new_data)
+# print(new_data)
 
 scaled_data_new = process.fit_transform(new_data)
-
+res = model.predict(new_data.values)[0]
+if res == 1:
+    print("Yes , User can purchased")
+else:
+    print("No , User can purchased")
