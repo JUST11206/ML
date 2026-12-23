@@ -27,3 +27,7 @@ print(encoded_data.shape)
 
 final_data = np.hstack((scaled_data,encoded_data))
 #print(final_data)
+
+final_df = pd.DataFrame(final_data)
+final_df.dropna(inplace=True)
+
