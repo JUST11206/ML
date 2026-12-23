@@ -1,0 +1,1201 @@
+customer_id,age,annual_income_k,spending_score,purchase_frequency_monthly,average_order_value,membership_years,gender,city_tier,preferred_category,membership_type,payment_method
+11179,18.0,35.2,77.0,10.0,11.98,0.0,Male,Tier 3,Sports,Gold,UPI
+10866,47.0,78.9,51.0,11.2,74.67,7.3,Male,Tier 2,Fashion,Basic,UPI
+10102,34.0,44.1,33.0,5.7,62.78,3.8,Female,Tier 1,Beauty,Gold,Debit Card
+10440,24.0,40.3,86.0,2.9,24.61,3.0,Male,Tier 1,Grocery,Basic,Credit Card
+10059,30.0,65.9,66.0,11.7,28.77,2.7,,Tier 2,Sports,Silver,Credit Card
+11121,39.0,73.7,46.0,7.2,74.1,4.4,Female,Tier 1,Grocery,Platinum,UPI
+10324,24.0,53.7,49.0,,33.97,4.9,Male,Tier 1,Electronics,Silver,UPI
+10975,45.0,72.6,17.0,0.0,80.76,6.4,Male,Tier 3,Fashion,Gold,UPI
+10412,25.0,105.4,59.0,5.1,58.15,2.6,Male,Tier 3,Home,Basic,
+10856,46.0,,51.0,4.0,71.44,4.0,Male,Tier 2,Home,Basic,Credit Card
+10821,21.0,50.4,88.0,7.3,23.95,2.2,Female,Tier 2,Electronics,Basic,Cash
+10045,69.0,62.3,83.0,5.7,100.85,5.6,Female,Tier 1,Fashion,Gold,UPI
+10050,21.0,,72.0,8.4,33.03,0.7,Female,Tier 2,,Platinum,UPI
+10850,51.0,86.5,61.0,10.2,81.36,4.5,,Tier 3,Electronics,Basic,Debit Card
+10241,,126.2,86.0,7.5,103.61,12.6,Male,Tier 1,Electronics,Silver,UPI
+10171,45.0,88.9,33.0,2.2,101.19,5.2,Male,Tier 2,Electronics,Silver,Cash
+10524,37.0,60.5,31.0,3.8,54.38,4.0,Female,Tier 3,Electronics,Platinum,Cash
+10766,33.0,44.7,53.0,8.4,5.0,5.0,Male,Tier 1,Sports,Platinum,Debit Card
+10839,45.0,86.5,22.0,4.4,82.29,7.9,Female,Tier 3,Grocery,Silver,Wallet
+10424,35.0,37.0,84.0,8.5,5.0,0.0,,Tier 1,Home,Gold,UPI
+10381,46.0,76.4,,1.8,33.32,0.2,Female,Tier 2,Beauty,Basic,Credit Card
+10610,56.0,81.5,22.0,,59.74,,Male,Tier 2,Home,Silver,Wallet
+10677,46.0,127.7,72.0,7.0,117.16,7.0,Male,Tier 1,Electronics,Silver,UPI
+10345,67.0,110.4,57.0,6.4,132.83,5.5,Female,Tier 3,Electronics,Gold,UPI
+10110,54.0,115.5,45.0,4.4,111.38,7.9,Male,Tier 1,Fashion,Silver,Debit Card
+10278,45.0,90.4,31.0,1.2,84.27,4.7,Male,Tier 2,Fashion,Silver,Credit Card
+10678,42.0,89.9,20.0,0.1,79.71,0.7,Female,Tier 3,Grocery,Silver,Wallet
+10571,38.0,78.4,17.0,5.4,53.1,8.5,Female,Tier 2,Sports,Gold,Cash
+10359,40.0,60.8,17.0,2.3,87.26,6.4,Male,Tier 3,Electronics,Basic,
+10599,46.0,110.5,79.0,11.2,,5.8,Female,Tier 2,Home,Basic,Debit Card
+10391,24.0,77.4,55.0,7.0,89.23,4.5,Male,Tier 2,Electronics,Basic,Credit Card
+10894,18.0,67.6,,7.8,68.27,4.0,Female,Tier 3,Sports,Silver,UPI
+10693,26.0,30.0,54.0,4.4,23.13,1.8,Female,Tier 2,Fashion,Gold,UPI
+10728,21.0,26.0,56.0,3.3,41.66,0.5,Female,Tier 1,,Basic,Debit Card
+10363,37.0,21.7,89.0,9.6,29.32,0.6,Female,Tier 1,Beauty,Silver,Credit Card
+10597,26.0,,36.0,4.4,54.84,3.3,Female,,Fashion,Basic,Wallet
+10428,40.0,103.0,,8.1,74.21,9.3,Male,Tier 1,Sports,Platinum,UPI
+10071,30.0,33.6,76.0,,25.36,2.3,Female,Tier 3,Sports,Gold,UPI
+10322,36.0,94.5,33.0,5.9,56.82,6.2,Male,Tier 2,Sports,Basic,UPI
+10653,40.0,46.6,72.0,6.8,56.79,4.3,Female,Tier 1,Fashion,Basic,UPI
+11066,53.0,119.3,58.0,5.8,116.15,7.2,Male,Tier 1,Fashion,Gold,UPI
+10108,39.0,30.2,85.0,8.9,5.0,2.8,Male,Tier 3,Electronics,Platinum,Credit Card
+11109,,124.7,80.0,7.4,96.95,12.5,Male,Tier 2,Beauty,Platinum,Cash
+10356,20.0,38.5,61.0,6.9,76.49,0.0,Female,Tier 1,Electronics,Silver,Cash
+10951,39.0,77.6,56.0,2.2,19.15,4.5,Female,Tier 2,Grocery,Silver,Credit Card
+10343,34.0,112.2,50.0,9.0,,3.3,Male,Tier 1,Grocery,Basic,Credit Card
+10355,39.0,110.7,35.0,1.4,64.76,6.4,Female,Tier 1,Sports,Basic,Debit Card
+10024,54.0,117.0,75.0,7.0,94.41,8.4,Male,Tier 1,Grocery,Basic,Debit Card
+10044,35.0,85.6,53.0,1.7,53.72,7.0,Male,Tier 2,Home,Silver,Debit Card
+10244,40.0,54.5,57.0,6.4,37.96,1.8,Male,Tier 1,Fashion,Platinum,
+10738,51.0,82.6,47.0,0.0,123.17,7.2,Male,Tier 2,Grocery,Gold,Debit Card
+11136,40.0,102.7,32.0,4.0,93.35,4.6,Female,Tier 1,Grocery,Silver,Credit Card
+10368,37.0,34.6,66.0,5.5,58.62,1.7,Female,Tier 2,Fashion,Basic,Credit Card
+10164,18.0,31.3,87.0,9.2,42.8,0.6,Female,Tier 2,Electronics,Silver,UPI
+11116,18.0,38.3,63.0,11.0,39.4,2.3,Female,Tier 3,Sports,Platinum,Credit Card
+10333,38.0,66.9,36.0,7.9,27.47,2.5,Male,Tier 3,Beauty,Basic,UPI
+10989,35.0,106.9,22.0,5.5,105.93,4.0,Male,Tier 2,Electronics,Silver,Wallet
+11173,49.0,54.9,67.0,6.0,15.04,3.8,Female,Tier 3,Home,Basic,Wallet
+11002,52.0,68.9,34.0,3.3,91.61,7.7,Female,Tier 1,Sports,Platinum,Credit Card
+10378,,103.7,28.0,0.0,66.44,4.7,Female,Tier 1,Home,Gold,Cash
+10310,18.0,46.7,61.0,7.9,100.24,0.2,Female,Tier 2,Fashion,Platinum,Credit Card
+10156,45.0,27.2,59.0,7.6,45.39,2.4,Male,Tier 1,Beauty,Basic,UPI
+10211,,56.7,,4.5,92.64,2.6,Female,Tier 1,Grocery,Basic,UPI
+10087,43.0,48.4,75.0,4.8,38.88,1.1,Female,Tier 1,Home,Platinum,Credit Card
+10169,49.0,96.4,72.0,6.8,104.62,4.8,Female,Tier 1,Beauty,Silver,Cash
+10995,56.0,,83.0,7.7,89.15,7.1,Male,Tier 3,Fashion,Basic,Credit Card
+10052,18.0,62.4,90.0,3.3,10.45,0.0,Male,Tier 3,Fashion,Gold,UPI
+10439,45.0,73.7,59.0,3.4,55.53,4.7,Male,Tier 1,Fashion,Platinum,UPI
+10550,41.0,51.8,40.0,2.6,81.97,4.1,Male,Tier 3,Fashion,Basic,UPI
+10491,33.0,43.2,63.0,7.2,54.52,4.3,Male,Tier 3,Electronics,Basic,Cash
+10426,47.0,96.9,59.0,4.7,114.27,11.0,,Tier 1,Sports,Silver,UPI
+10136,19.0,60.2,61.0,7.5,31.03,1.6,Female,Tier 2,Sports,Silver,UPI
+11192,25.0,87.5,23.0,3.3,103.71,0.7,Male,Tier 1,Electronics,Basic,Credit Card
+10055,25.0,69.1,60.0,6.8,78.42,2.8,Male,Tier 2,Home,Gold,Credit Card
+10079,48.0,40.5,54.0,2.1,25.42,3.8,Female,Tier 2,Grocery,Silver,UPI
+10431,54.0,124.8,80.0,10.1,147.12,6.9,Male,Tier 3,Beauty,Basic,Credit Card
+10185,42.0,26.8,45.0,5.4,9.67,4.1,Male,Tier 2,Home,Silver,Wallet
+10057,42.0,58.5,,2.0,82.89,,Female,Tier 1,Home,Basic,UPI
+10943,38.0,46.7,88.0,10.7,9.43,2.9,Female,Tier 2,Sports,Basic,UPI
+10851,,56.3,76.0,10.2,37.45,0.0,Other,Tier 3,Grocery,Basic,UPI
+11164,39.0,14.2,63.0,10.5,14.37,2.0,Other,Tier 2,Fashion,Silver,Credit Card
+10219,48.0,103.4,59.0,3.2,62.29,7.2,Male,Tier 3,Grocery,Silver,Debit Card
+10845,37.0,56.4,77.0,9.0,49.11,1.1,Male,Tier 1,Beauty,Basic,UPI
+10114,48.0,61.8,64.0,6.8,35.33,2.5,Male,Tier 2,Electronics,Platinum,UPI
+10549,40.0,58.0,,6.6,64.1,6.0,Male,,Fashion,Gold,Credit Card
+11019,18.0,,80.0,5.9,,2.3,Male,Tier 1,Electronics,Basic,UPI
+11073,42.0,80.3,1.0,5.0,97.24,4.6,Female,Tier 2,Sports,Basic,Debit Card
+10175,49.0,49.1,69.0,10.0,29.0,0.5,Male,Tier 2,Electronics,Gold,UPI
+11023,,104.6,79.0,8.2,80.53,10.5,Female,Tier 3,,Platinum,Credit Card
+10616,47.0,99.4,44.0,7.7,65.77,3.7,Male,,Sports,Silver,Wallet
+10514,45.0,82.3,25.0,,,4.2,Female,Tier 2,Electronics,Basic,Credit Card
+10462,36.0,35.9,64.0,9.4,64.69,1.5,Female,Tier 2,Electronics,Basic,UPI
+10287,24.0,19.0,86.0,9.4,26.11,0.0,Female,Tier 1,Electronics,Gold,UPI
+10382,49.0,125.9,71.0,7.2,,10.2,Female,Tier 2,Electronics,Silver,Credit Card
+11008,33.0,64.3,55.0,4.3,116.35,4.1,Female,Tier 3,Electronics,Silver,UPI
+10671,32.0,57.6,95.0,6.4,33.71,3.9,Male,Tier 2,Beauty,Platinum,UPI
+10535,,22.5,84.0,9.9,41.93,0.5,Male,Tier 2,Grocery,Silver,Credit Card
+10910,40.0,85.2,44.0,2.3,82.0,5.9,Female,Tier 1,Electronics,Gold,Credit Card
+10293,69.0,109.8,56.0,6.4,79.47,9.9,Female,Tier 2,Sports,Basic,Credit Card
+10124,42.0,107.3,38.0,6.5,100.65,8.6,Female,Tier 1,Home,Basic,Cash
+10583,22.0,66.8,79.0,5.9,31.33,3.2,Female,Tier 2,Sports,Basic,Debit Card
+10141,40.0,113.9,39.0,7.6,91.76,5.4,,Tier 3,Fashion,Basic,Debit Card
+10736,26.0,68.6,52.0,3.8,75.89,7.1,Female,Tier 3,Electronics,Basic,Cash
+10082,43.0,138.9,11.0,4.9,83.69,6.4,Female,Tier 1,Electronics,Basic,UPI
+10882,27.0,64.1,40.0,1.1,68.91,3.7,Male,,Electronics,Basic,Debit Card
+10740,41.0,110.9,24.0,1.4,120.54,4.5,Female,Tier 1,Grocery,Basic,UPI
+11102,48.0,129.2,44.0,0.0,94.65,6.0,Female,Tier 2,Home,Basic,UPI
+10909,18.0,34.8,100.0,8.6,27.58,0.0,Male,Tier 3,Electronics,Gold,UPI
+11167,44.0,133.1,70.0,8.2,105.41,4.6,Male,Tier 1,Grocery,,Credit Card
+10937,53.0,114.9,,6.4,81.53,9.5,Male,Tier 2,Home,Gold,Credit Card
+10372,19.0,30.7,81.0,7.8,5.0,2.4,Female,Tier 1,Grocery,Basic,Credit Card
+10890,58.0,75.4,61.0,6.8,26.56,4.1,Male,Tier 2,Grocery,Silver,UPI
+10157,36.0,88.1,33.0,2.3,128.97,0.4,,Tier 3,Fashion,Basic,UPI
+10992,40.0,12.0,78.0,6.0,,1.0,Male,Tier 1,Grocery,Basic,UPI
+10622,52.0,84.0,37.0,5.5,76.95,9.8,Female,Tier 2,Fashion,Silver,Debit Card
+11038,41.0,106.8,33.0,,65.41,2.1,Male,Tier 1,Fashion,Basic,UPI
+10245,,72.9,54.0,,77.57,0.0,Male,Tier 1,Electronics,Platinum,
+10159,35.0,54.2,68.0,5.9,75.78,5.9,Female,Tier 1,Fashion,Basic,UPI
+10746,45.0,77.4,1.0,3.9,118.0,0.4,Female,Tier 3,Sports,Basic,UPI
+10193,24.0,12.0,75.0,8.7,5.0,1.8,Female,Tier 2,Home,Silver,UPI
+10534,54.0,59.4,66.0,5.4,74.1,5.4,Female,,Grocery,Silver,Debit Card
+10904,42.0,91.3,28.0,2.6,,3.3,Female,Tier 1,Home,Silver,Cash
+11004,18.0,32.9,81.0,12.1,5.0,0.0,Female,Tier 2,Beauty,Gold,Wallet
+11070,55.0,93.9,16.0,1.2,76.08,5.7,,Tier 1,Home,Basic,UPI
+10414,59.0,96.7,68.0,10.1,120.07,7.0,Male,Tier 1,Grocery,Silver,Debit Card
+11187,47.0,78.6,44.0,,75.22,6.0,Female,Tier 3,Electronics,Silver,Debit Card
+10328,35.0,39.4,35.0,6.6,87.7,2.6,Female,Tier 1,Home,Silver,UPI
+10129,24.0,51.8,51.0,6.1,24.63,1.1,Female,Tier 3,Home,Basic,Credit Card
+10695,54.0,92.9,93.0,8.4,,6.5,Male,Tier 2,Fashion,Basic,UPI
+10631,36.0,96.3,90.0,7.6,91.57,9.3,Male,Tier 3,Electronics,Silver,Credit Card
+10275,25.0,70.0,51.0,1.9,32.19,1.5,,Tier 2,Home,Basic,UPI
+11148,53.0,79.9,64.0,7.4,126.79,7.2,Female,Tier 2,Fashion,Basic,Credit Card
+10309,27.0,29.6,71.0,12.7,43.81,0.2,Male,Tier 1,Electronics,Silver,UPI
+10234,34.0,63.2,40.0,7.2,67.19,4.8,Female,Tier 1,Home,Silver,
+11048,43.0,21.6,83.0,6.5,41.65,,Female,Tier 2,Beauty,Platinum,Cash
+10623,60.0,108.8,78.0,4.2,123.58,6.6,Female,Tier 3,Fashion,Basic,UPI
+10644,27.0,57.1,90.0,8.6,30.72,2.3,Female,Tier 1,Fashion,Basic,Debit Card
+10479,18.0,68.4,55.0,7.2,82.26,0.3,Female,Tier 2,Fashion,Basic,UPI
+10472,51.0,90.1,34.0,2.5,89.52,5.4,Female,Tier 1,Fashion,Silver,UPI
+10926,31.0,19.5,74.0,6.5,53.87,0.7,Female,Tier 3,Electronics,Basic,Credit Card
+11098,45.0,79.6,67.0,9.7,89.85,7.5,Male,Tier 1,Electronics,Silver,UPI
+10627,38.0,116.5,86.0,10.5,113.43,6.1,Female,Tier 2,Fashion,,UPI
+10395,33.0,51.5,69.0,,57.23,0.5,Male,Tier 2,Fashion,Platinum,UPI
+10637,35.0,80.5,44.0,4.8,74.43,4.1,Male,Tier 1,Electronics,Basic,Cash
+10768,24.0,25.9,61.0,9.8,,0.0,Female,Tier 2,Sports,Basic,Credit Card
+10533,38.0,109.6,40.0,1.4,84.1,4.3,Male,Tier 2,Grocery,Gold,Debit Card
+10718,38.0,18.0,42.0,7.3,5.0,3.2,Male,Tier 1,Electronics,Basic,UPI
+10667,57.0,103.2,88.0,3.7,112.46,11.1,Female,Tier 3,Grocery,,Debit Card
+10598,29.0,57.5,36.0,5.8,16.71,1.1,Male,,Grocery,Basic,Credit Card
+10482,27.0,19.2,76.0,8.8,69.87,4.0,Female,Tier 3,Sports,Basic,Credit Card
+11103,56.0,129.5,90.0,6.4,125.59,9.7,Male,Tier 1,Electronics,Silver,UPI
+10315,39.0,60.1,,4.9,106.45,,Female,Tier 3,Electronics,Gold,Debit Card
+10729,33.0,108.9,20.0,2.5,57.9,4.7,Male,Tier 2,Grocery,Silver,UPI
+10210,29.0,95.3,40.0,0.0,58.57,3.7,Male,Tier 1,Beauty,Gold,Cash
+10934,29.0,56.9,25.0,4.6,28.52,1.9,Male,Tier 1,Grocery,,Credit Card
+10434,53.0,100.4,69.0,4.4,77.12,4.8,Female,,Electronics,Platinum,UPI
+10329,30.0,56.9,22.0,2.6,,0.5,Female,Tier 3,Sports,Basic,
+10261,28.0,28.1,73.0,7.6,32.53,1.9,Male,Tier 2,Home,Silver,Credit Card
+11117,37.0,29.0,100.0,11.0,59.0,2.3,Female,Tier 1,Home,,Debit Card
+10307,43.0,104.4,32.0,1.9,93.22,5.9,Female,Tier 2,Fashion,Silver,Wallet
+11067,46.0,63.1,,,81.03,6.4,Female,Tier 1,Sports,Basic,Debit Card
+10928,56.0,110.0,59.0,6.2,96.76,15.0,Female,Tier 2,Fashion,Basic,UPI
+11025,51.0,30.1,31.0,3.9,40.41,4.3,Male,Tier 3,Fashion,Basic,Cash
+10271,29.0,58.5,,10.7,28.56,0.0,Male,Tier 2,Electronics,Silver,UPI
+10291,63.0,104.6,73.0,7.1,109.83,6.3,Female,Tier 3,Fashion,Basic,UPI
+10813,36.0,120.5,51.0,7.9,88.06,10.5,Female,Tier 2,Grocery,Basic,Cash
+10097,50.0,69.3,32.0,0.0,73.54,5.6,Male,Tier 2,Fashion,Basic,UPI
+10888,18.0,37.2,75.0,5.4,73.52,3.3,Female,Tier 2,Fashion,Basic,UPI
+10819,35.0,45.2,62.0,8.8,29.61,3.0,Male,Tier 3,Fashion,Basic,Credit Card
+10032,67.0,84.1,100.0,5.1,72.66,9.5,Male,Tier 1,Sports,Gold,UPI
+10763,22.0,37.2,93.0,9.5,56.42,1.5,Female,Tier 1,Fashion,Silver,Wallet
+10954,28.0,25.9,76.0,7.5,22.82,0.0,Female,Tier 1,Home,Basic,Cash
+10320,54.0,92.6,89.0,6.5,79.6,1.0,Male,Tier 1,Fashion,Gold,UPI
+10299,,51.7,38.0,3.4,47.92,,Female,Tier 3,Home,Basic,Wallet
+10200,49.0,122.3,40.0,,74.5,8.0,Male,,Home,Silver,UPI
+10561,36.0,25.8,88.0,8.5,36.61,0.9,Male,Tier 3,Grocery,Silver,Credit Card
+10179,55.0,99.2,48.0,6.4,148.16,6.6,Male,Tier 1,Electronics,Basic,UPI
+11132,49.0,91.2,37.0,2.5,112.27,3.8,Female,Tier 1,Electronics,Silver,UPI
+10089,21.0,47.7,90.0,13.0,5.66,0.0,Male,Tier 2,Fashion,Basic,Debit Card
+10788,,75.6,16.0,2.7,81.83,8.8,Other,Tier 2,Beauty,Basic,Debit Card
+10725,18.0,40.8,76.0,6.3,,0.0,Female,Tier 2,Fashion,Basic,Debit Card
+10827,38.0,32.4,58.0,5.6,71.38,3.3,Male,Tier 2,,Basic,Debit Card
+10209,30.0,64.5,84.0,10.7,25.1,0.0,Male,Tier 3,Home,Gold,Wallet
+11040,32.0,56.9,86.0,11.0,27.43,0.0,Other,Tier 1,Home,Silver,UPI
+10297,59.0,86.9,55.0,4.7,92.61,7.7,Female,Tier 3,Electronics,Gold,UPI
+10998,19.0,12.0,68.0,9.7,69.91,4.7,Female,Tier 1,Home,Basic,Cash
+10498,26.0,69.4,70.0,7.5,76.34,,Female,Tier 2,Fashion,Basic,Credit Card
+10835,31.0,76.4,41.0,6.1,20.56,3.9,Female,Tier 3,Home,Silver,Debit Card
+10430,45.0,95.7,62.0,8.3,104.78,6.2,Other,Tier 2,Electronics,Silver,UPI
+10507,41.0,58.8,29.0,,100.65,5.9,Female,Tier 1,Electronics,Basic,UPI
+10831,36.0,55.9,39.0,6.5,56.43,1.8,Male,Tier 3,Fashion,Silver,Credit Card
+10694,50.0,83.5,48.0,5.8,,5.5,Male,Tier 1,Fashion,Basic,Debit Card
+10011,41.0,85.6,23.0,2.5,113.7,8.6,Female,,Grocery,Basic,Cash
+10848,49.0,56.9,53.0,4.0,44.84,0.0,Female,Tier 1,Home,Silver,Cash
+10463,32.0,138.2,63.0,7.1,126.22,7.6,Male,Tier 3,Electronics,Gold,UPI
+10199,18.0,61.9,82.0,9.1,33.6,0.6,Other,Tier 2,Sports,Basic,UPI
+10060,33.0,30.2,93.0,,45.5,1.1,Female,Tier 2,Grocery,,UPI
+10907,39.0,111.5,36.0,,82.7,8.8,Other,Tier 2,Fashion,Gold,Debit Card
+10997,31.0,57.0,64.0,10.8,5.0,1.9,Male,Tier 1,Electronics,Silver,Debit Card
+10276,51.0,81.5,30.0,0.5,,7.8,Male,Tier 1,Sports,Silver,UPI
+10809,43.0,109.6,16.0,0.0,85.65,5.0,Female,Tier 2,Fashion,Silver,Debit Card
+10908,18.0,32.1,67.0,9.3,57.49,2.9,Male,Tier 2,Sports,Silver,Debit Card
+10658,48.0,119.0,40.0,0.4,61.04,7.5,Other,,Fashion,Gold,Credit Card
+10957,39.0,29.1,40.0,5.8,85.89,3.5,Male,Tier 3,Fashion,Basic,Credit Card
+10886,33.0,95.3,32.0,,,7.5,Male,,,Basic,Cash
+10221,28.0,100.3,58.0,0.0,107.21,7.7,Male,Tier 1,Fashion,Gold,Credit Card
+10789,37.0,112.5,73.0,,87.44,7.0,Male,Tier 1,Fashion,Silver,Cash
+10712,20.0,42.6,50.0,3.2,40.87,4.4,Male,Tier 3,Fashion,Basic,Credit Card
+10714,65.0,73.9,69.0,8.4,96.25,8.0,Female,Tier 3,Sports,Basic,UPI
+11113,25.0,,60.0,4.4,67.97,1.0,Female,Tier 3,Sports,Basic,Debit Card
+11191,33.0,108.7,57.0,2.5,124.64,4.0,Female,Tier 3,Beauty,Basic,UPI
+10790,30.0,55.6,34.0,4.1,68.2,3.6,Male,Tier 3,Fashion,,Debit Card
+10416,30.0,,89.0,7.0,30.73,1.5,Male,Tier 1,Fashion,Silver,Cash
+10899,29.0,43.9,93.0,7.9,66.02,4.1,Male,Tier 1,Sports,Gold,Cash
+10935,21.0,50.1,58.0,4.2,32.26,3.0,Female,Tier 2,Fashion,Gold,UPI
+10266,33.0,37.2,62.0,4.4,29.22,3.6,Female,Tier 3,Home,Gold,Debit Card
+10632,48.0,91.2,60.0,8.4,93.47,4.6,Female,Tier 3,Sports,Platinum,Credit Card
+10248,60.0,,28.0,0.2,111.69,3.7,Male,Tier 2,Sports,Platinum,UPI
+10683,27.0,46.7,81.0,5.0,14.7,2.7,Female,Tier 3,Grocery,Platinum,Cash
+10559,30.0,35.1,41.0,4.1,78.58,4.1,Male,Tier 1,Home,Silver,UPI
+11137,38.0,87.6,43.0,3.1,112.26,7.7,Female,Tier 1,Home,Basic,Debit Card
+10968,46.0,37.4,82.0,8.6,49.89,1.1,Male,Tier 2,Beauty,Basic,Credit Card
+11005,29.0,63.5,64.0,5.3,107.74,0.3,,Tier 2,Fashion,Silver,UPI
+10985,24.0,47.7,80.0,6.9,62.42,2.4,Female,Tier 1,Beauty,Silver,UPI
+10295,65.0,101.8,66.0,7.2,80.48,5.7,Male,Tier 1,,Basic,UPI
+10520,61.0,,67.0,9.0,142.93,3.3,Male,Tier 2,Fashion,Basic,
+10771,18.0,28.5,86.0,9.3,45.11,3.7,Female,Tier 3,Home,Basic,Debit Card
+10084,18.0,29.8,72.0,9.9,20.26,2.4,Other,Tier 2,Sports,Gold,UPI
+10232,57.0,77.2,30.0,5.4,81.94,5.5,Female,Tier 2,Home,Silver,Credit Card
+10621,41.0,34.2,55.0,8.9,51.88,0.8,Male,Tier 1,Fashion,Basic,UPI
+10334,42.0,107.6,97.0,12.1,107.46,7.4,Male,Tier 3,Beauty,Basic,UPI
+10130,18.0,44.3,36.0,3.7,43.59,3.8,Female,Tier 2,Electronics,Basic,UPI
+11012,35.0,47.1,60.0,6.2,13.92,0.5,Male,Tier 2,Grocery,Silver,Credit Card
+10645,35.0,53.1,71.0,3.1,68.72,3.2,Female,Tier 2,Sports,Basic,Wallet
+10974,58.0,113.8,,8.5,92.95,,Female,,Fashion,Basic,Credit Card
+10383,37.0,123.8,90.0,10.5,112.8,7.6,Male,Tier 3,Fashion,Basic,Credit Card
+10868,47.0,132.2,,10.3,109.52,7.6,Female,Tier 3,Grocery,Platinum,Wallet
+10543,47.0,125.6,38.0,7.3,92.7,10.5,Female,Tier 2,Beauty,Basic,UPI
+11194,54.0,112.4,84.0,8.7,110.53,10.6,Male,Tier 3,Electronics,Basic,Wallet
+10875,27.0,74.4,35.0,6.3,85.43,3.6,Female,Tier 3,Grocery,Gold,UPI
+10332,18.0,55.2,56.0,7.9,5.0,4.5,Female,Tier 3,Grocery,Gold,Cash
+10410,51.0,102.1,96.0,4.9,107.78,7.9,Male,Tier 1,Grocery,Basic,UPI
+10077,52.0,93.3,10.0,3.4,131.93,7.7,Female,Tier 2,Sports,Silver,UPI
+10869,32.0,18.6,85.0,2.4,52.25,2.6,Male,Tier 3,Beauty,Silver,Credit Card
+10139,56.0,123.2,,7.1,92.68,5.9,Female,Tier 3,Grocery,Gold,Debit Card
+10544,53.0,105.4,90.0,6.3,107.37,4.7,Male,Tier 2,Grocery,Silver,Cash
+10674,33.0,56.3,58.0,5.3,59.37,5.5,Female,Tier 3,Fashion,Platinum,Debit Card
+10921,35.0,24.7,79.0,6.3,27.06,1.1,Male,Tier 3,Electronics,Gold,UPI
+10064,30.0,47.6,42.0,5.0,40.84,4.1,Female,Tier 2,Beauty,Basic,UPI
+10142,22.0,108.5,29.0,5.7,88.84,4.6,Male,Tier 1,Fashion,Platinum,UPI
+10717,41.0,49.6,75.0,7.0,67.76,1.8,Female,Tier 2,Sports,Gold,UPI
+10377,49.0,89.6,74.0,6.6,99.63,5.1,Male,Tier 3,Grocery,Gold,Cash
+10364,26.0,34.9,58.0,11.5,22.42,2.3,Female,Tier 2,Fashion,Basic,Credit Card
+10140,33.0,46.7,67.0,8.9,70.33,1.3,Female,Tier 1,Fashion,Silver,UPI
+10885,28.0,53.7,98.0,5.0,5.0,3.7,Male,Tier 1,,Basic,UPI
+11042,33.0,35.5,58.0,4.7,,2.3,Male,Tier 2,Beauty,Gold,UPI
+10225,45.0,97.6,57.0,1.9,122.72,2.7,,Tier 1,Grocery,Basic,UPI
+10515,36.0,77.0,26.0,2.0,73.02,4.7,Female,Tier 3,Home,Basic,UPI
+10267,40.0,93.6,18.0,5.6,85.23,4.1,Female,Tier 3,Grocery,Silver,UPI
+11170,27.0,44.3,47.0,8.5,22.69,4.8,Male,Tier 2,Sports,Gold,Wallet
+10487,38.0,89.2,44.0,2.8,102.61,0.0,Male,Tier 1,Electronics,,Credit Card
+10353,29.0,60.1,51.0,7.3,53.64,,Male,Tier 1,Fashion,Silver,UPI
+11006,37.0,94.2,38.0,3.3,108.92,4.7,Female,Tier 1,,Basic,UPI
+10618,43.0,119.8,33.0,1.5,75.17,5.1,Male,Tier 2,Sports,Gold,UPI
+10668,51.0,115.3,82.0,7.7,97.12,11.2,Female,Tier 1,,Platinum,Cash
+10775,22.0,47.7,78.0,9.7,18.93,2.7,Female,Tier 3,,Gold,Debit Card
+10554,47.0,138.0,86.0,9.9,85.57,9.2,Male,Tier 1,Sports,Basic,Credit Card
+10576,43.0,78.5,36.0,5.5,78.0,6.6,Female,Tier 2,Fashion,Gold,UPI
+10915,34.0,91.2,,7.5,105.02,8.2,Male,Tier 3,Beauty,Silver,Debit Card
+10466,44.0,102.9,58.0,4.8,49.23,2.4,Female,Tier 3,Grocery,Basic,Debit Card
+10591,60.0,66.7,62.0,7.0,90.53,7.6,Female,Tier 2,Grocery,Silver,UPI
+10765,58.0,91.9,80.0,6.5,145.29,3.1,,Tier 2,Electronics,Gold,Credit Card
+10635,22.0,52.8,49.0,4.6,9.82,4.4,Female,Tier 2,Beauty,Basic,UPI
+10838,46.0,125.9,65.0,10.0,128.11,9.5,Female,Tier 2,Grocery,Silver,Debit Card
+10290,24.0,23.1,73.0,6.9,19.43,0.0,Female,Tier 2,Grocery,Gold,Credit Card
+10040,34.0,45.4,75.0,7.6,68.35,3.1,Female,Tier 2,Fashion,Basic,UPI
+10031,50.0,42.0,50.0,8.0,33.74,1.6,Female,Tier 2,Beauty,Gold,UPI
+10243,29.0,20.1,66.0,4.9,63.04,0.0,Other,Tier 2,Sports,Gold,Credit Card
+10429,26.0,23.9,74.0,9.2,40.48,1.7,Female,Tier 2,Home,Silver,UPI
+10137,51.0,,71.0,2.4,97.86,7.3,Female,Tier 2,Electronics,Basic,Debit Card
+11101,31.0,46.8,100.0,,66.74,1.6,Male,Tier 3,Home,Gold,Wallet
+10865,29.0,49.1,75.0,10.0,23.22,1.9,Female,Tier 2,Grocery,Basic,UPI
+10004,49.0,51.0,38.0,7.8,53.13,3.3,Male,Tier 2,Beauty,Basic,UPI
+10833,44.0,68.6,33.0,2.6,77.33,9.6,Male,,Fashion,Gold,Cash
+10603,41.0,130.4,56.0,5.8,130.74,8.1,Male,Tier 1,Beauty,Basic,UPI
+11034,51.0,100.3,77.0,7.5,,4.4,Male,Tier 2,Electronics,Silver,Cash
+10655,55.0,111.8,96.0,6.4,,7.9,Male,Tier 1,Home,Silver,UPI
+10844,33.0,97.8,35.0,3.2,,3.9,Female,,Beauty,Platinum,UPI
+10784,28.0,55.9,23.0,7.7,69.53,3.1,Female,Tier 3,Home,Basic,Cash
+11074,50.0,106.8,57.0,5.3,86.96,7.5,Male,Tier 1,Beauty,Platinum,UPI
+10443,39.0,89.1,51.0,2.3,45.43,2.7,Male,Tier 2,Electronics,Basic,Debit Card
+11178,40.0,98.3,30.0,0.0,103.54,5.4,Male,Tier 3,Fashion,Gold,Credit Card
+10436,18.0,26.4,60.0,8.0,47.88,3.4,Female,Tier 2,Grocery,Basic,Credit Card
+11169,53.0,128.5,100.0,6.5,100.8,11.5,Female,Tier 2,Home,Gold,Wallet
+10101,51.0,92.4,70.0,5.1,141.14,8.1,Male,Tier 3,Fashion,Basic,UPI
+10773,35.0,80.8,57.0,3.5,,1.9,Female,Tier 2,Fashion,,UPI
+10495,57.0,,80.0,3.7,96.74,7.1,Male,Tier 1,Fashion,Gold,Credit Card
+11028,35.0,60.9,54.0,3.1,,8.9,Female,Tier 1,Electronics,Gold,Debit Card
+10807,33.0,77.2,33.0,7.4,66.4,3.2,Female,,Electronics,Basic,Credit Card
+11142,47.0,134.7,80.0,6.5,101.98,8.0,Male,Tier 2,Grocery,Silver,Wallet
+10846,56.0,95.1,48.0,8.0,96.42,3.6,Male,Tier 2,Grocery,Basic,UPI
+10987,41.0,93.2,46.0,3.9,122.62,6.3,Female,Tier 2,Home,Gold,Debit Card
+10228,47.0,96.9,77.0,5.4,73.81,2.8,Female,Tier 1,Electronics,Basic,UPI
+11193,52.0,101.2,74.0,5.0,109.66,2.6,Female,Tier 1,Home,Basic,Wallet
+10672,36.0,66.8,63.0,4.0,51.01,0.6,Female,Tier 1,Home,Silver,Credit Card
+10859,43.0,62.1,12.0,4.5,136.61,7.0,Female,Tier 1,Electronics,Silver,UPI
+10925,22.0,30.7,84.0,9.8,31.2,2.4,,Tier 1,Sports,Gold,Cash
+10067,31.0,30.6,65.0,2.6,62.63,2.3,Female,Tier 1,Beauty,Platinum,Credit Card
+10068,33.0,110.5,49.0,0.0,120.63,7.6,Female,Tier 1,Grocery,Silver,UPI
+10817,52.0,,99.0,7.9,130.41,4.9,Male,Tier 2,Electronics,Silver,UPI
+10212,38.0,,42.0,4.1,60.37,1.5,Male,Tier 1,Fashion,Gold,UPI
+10013,29.0,67.1,60.0,3.6,46.31,3.9,Female,Tier 2,Fashion,Gold,Credit Card
+10494,28.0,94.3,42.0,0.3,90.84,4.7,Female,Tier 1,Home,Silver,Credit Card
+11165,28.0,12.0,83.0,9.8,15.04,0.0,Female,Tier 2,Sports,Basic,UPI
+10300,39.0,32.3,78.0,5.0,40.73,1.4,Female,Tier 1,Electronics,Basic,Credit Card
+10411,23.0,50.3,46.0,10.0,40.47,3.0,Male,Tier 2,Fashion,Silver,Credit Card
+10757,33.0,98.0,22.0,4.5,118.35,5.5,Male,Tier 2,Electronics,Basic,Wallet
+11075,,99.9,65.0,6.9,129.16,7.8,Female,Tier 3,Electronics,Basic,UPI
+10696,24.0,52.3,50.0,7.5,15.17,5.1,Female,Tier 1,Home,Silver,Credit Card
+11151,31.0,44.4,70.0,9.7,5.0,0.3,Female,Tier 1,Fashion,Basic,Credit Card
+10724,53.0,88.7,62.0,5.5,81.1,,Male,Tier 3,Electronics,Basic,Wallet
+11016,24.0,33.0,89.0,7.2,5.0,5.2,Male,Tier 3,Electronics,Silver,UPI
+10528,38.0,112.6,73.0,5.0,95.76,6.1,Female,Tier 2,Electronics,Silver,UPI
+10600,27.0,44.7,36.0,4.8,45.08,4.0,Female,Tier 2,Grocery,Silver,UPI
+11120,53.0,128.6,63.0,6.9,124.27,6.6,Female,Tier 2,,Silver,UPI
+10567,34.0,44.6,69.0,,48.61,2.4,Male,Tier 3,Fashion,Platinum,UPI
+10731,40.0,124.9,33.0,4.7,74.04,8.8,Female,Tier 3,Sports,Basic,Credit Card
+10274,18.0,54.1,53.0,3.8,26.03,3.2,Female,Tier 2,Grocery,Silver,UPI
+10967,52.0,105.3,85.0,2.3,74.17,5.4,Female,Tier 2,Home,Platinum,UPI
+10238,48.0,130.4,62.0,6.3,86.71,10.1,Female,Tier 2,Grocery,Silver,UPI
+10406,38.0,118.9,58.0,11.9,,8.1,Female,Tier 1,Electronics,Silver,Cash
+10003,71.0,,82.0,4.8,87.44,8.3,Male,Tier 2,Sports,,Credit Card
+10007,26.0,38.2,65.0,,64.63,,Male,Tier 1,Fashion,Basic,Cash
+10312,,98.6,38.0,3.1,82.38,6.8,Male,Tier 2,Electronics,Gold,UPI
+11091,35.0,64.3,80.0,6.6,51.82,1.1,Female,Tier 2,Grocery,Gold,UPI
+10452,55.0,95.4,70.0,5.4,82.69,5.6,Female,Tier 3,Home,Gold,Wallet
+10722,44.0,105.3,,4.8,47.12,2.5,Female,Tier 1,Fashion,Gold,Credit Card
+10216,47.0,82.7,29.0,3.9,31.13,2.5,Male,Tier 2,Electronics,Silver,Credit Card
+11086,44.0,57.3,52.0,5.4,76.94,3.4,Male,Tier 3,Beauty,Gold,Debit Card
+10028,35.0,50.7,97.0,1.7,52.29,0.0,Male,,Fashion,Basic,UPI
+11158,37.0,38.7,65.0,12.3,35.65,1.2,Female,Tier 2,Fashion,Platinum,Wallet
+10362,36.0,,90.0,11.8,88.42,4.5,Male,Tier 3,Grocery,Basic,Credit Card
+10823,44.0,74.3,28.0,1.8,46.23,5.4,Male,,Home,Silver,Debit Card
+10781,24.0,30.8,70.0,8.4,43.55,1.2,Female,Tier 2,Home,Gold,Debit Card
+10629,37.0,56.9,63.0,1.9,72.3,2.7,Female,Tier 2,Grocery,Basic,Credit Card
+10454,18.0,52.0,92.0,,28.87,3.2,Male,Tier 2,Home,Gold,UPI
+10739,47.0,106.1,22.0,0.6,55.85,7.7,Male,Tier 1,Electronics,Gold,
+10536,29.0,52.6,75.0,9.4,81.06,2.8,Male,Tier 3,Sports,Basic,UPI
+11050,41.0,31.6,69.0,10.4,23.35,0.0,Male,Tier 1,Grocery,Silver,UPI
+10399,35.0,82.4,,6.6,79.31,3.9,Female,Tier 3,Sports,Basic,UPI
+10257,49.0,92.7,85.0,5.3,137.67,7.4,Male,Tier 1,Fashion,,Credit Card
+10292,26.0,27.5,52.0,8.5,52.38,2.2,Female,Tier 3,Grocery,Gold,Credit Card
+10026,26.0,37.2,70.0,9.8,21.09,0.4,Female,Tier 1,Sports,Basic,UPI
+10337,22.0,53.4,87.0,6.6,66.55,3.4,Female,Tier 1,Grocery,Basic,Debit Card
+10585,47.0,118.1,70.0,,42.65,4.4,Other,Tier 2,Electronics,Basic,Cash
+10048,38.0,120.4,21.0,2.1,100.5,3.2,Male,Tier 1,Grocery,Silver,Cash
+10319,43.0,,37.0,3.2,98.69,5.7,Male,Tier 3,Beauty,Silver,UPI
+10107,54.0,83.7,39.0,0.4,61.15,6.6,Male,Tier 2,Fashion,Silver,Credit Card
+10799,33.0,68.0,50.0,6.5,48.39,7.1,Male,Tier 3,Home,Basic,Debit Card
+10056,62.0,63.1,68.0,4.0,101.37,5.2,Female,Tier 2,Fashion,Basic,Credit Card
+10523,23.0,47.2,67.0,6.4,30.5,2.0,Male,Tier 3,Electronics,Silver,Cash
+10214,52.0,87.7,78.0,8.2,105.75,3.3,Male,Tier 3,Grocery,Gold,Debit Card
+10121,35.0,56.2,40.0,6.5,31.39,0.0,Male,Tier 3,Grocery,Basic,Wallet
+10918,30.0,51.8,77.0,12.7,26.92,0.0,Male,Tier 3,Beauty,Basic,Credit Card
+11068,26.0,83.3,33.0,6.0,91.97,2.8,Male,Tier 1,Grocery,,UPI
+11118,51.0,121.0,73.0,6.2,127.86,6.6,Male,Tier 2,Home,Platinum,UPI
+10073,51.0,87.3,68.0,2.6,98.34,10.3,Other,Tier 1,Fashion,Basic,UPI
+10948,55.0,116.7,70.0,0.1,91.96,8.5,Male,Tier 2,Sports,Silver,Credit Card
+10747,36.0,96.2,37.0,3.9,111.19,6.7,Male,Tier 1,Sports,Platinum,UPI
+10716,18.0,56.9,65.0,6.3,71.0,3.0,Female,Tier 1,Sports,Platinum,Debit Card
+10558,31.0,96.0,42.0,0.0,101.56,5.8,Female,Tier 1,Electronics,Gold,UPI
+11082,46.0,99.1,60.0,8.6,108.1,6.2,Male,Tier 2,Grocery,Gold,Debit Card
+11046,39.0,91.3,26.0,0.8,81.14,8.0,Female,Tier 1,Fashion,Gold,UPI
+10553,22.0,66.4,94.0,10.2,6.76,4.1,Male,Tier 2,Electronics,Basic,Credit Card
+10562,28.0,54.2,77.0,12.1,56.19,4.7,Female,Tier 2,Grocery,Platinum,Cash
+10425,27.0,47.6,,5.7,43.19,0.6,Female,,Fashion,Basic,Credit Card
+11014,55.0,,38.0,7.4,116.71,6.7,Female,Tier 1,,Basic,Debit Card
+10326,36.0,23.6,,10.0,36.13,2.7,Female,Tier 3,Grocery,Silver,UPI
+10924,31.0,77.3,40.0,8.5,32.33,4.2,Male,Tier 1,Grocery,Silver,Credit Card
+10317,46.0,114.2,25.0,0.8,97.39,7.4,Female,Tier 3,Fashion,Silver,UPI
+10804,34.0,46.8,52.0,2.8,53.95,4.3,Male,Tier 2,Fashion,Gold,Credit Card
+11163,33.0,111.9,,6.8,96.39,6.6,Female,,Electronics,Silver,UPI
+10529,24.0,56.3,44.0,6.2,30.92,0.7,Female,Tier 2,Beauty,Gold,UPI
+10837,31.0,47.7,54.0,9.2,44.5,3.7,Male,Tier 1,Home,Silver,UPI
+10715,62.0,82.3,67.0,9.0,117.06,5.4,Female,Tier 2,Beauty,Gold,UPI
+10901,40.0,83.2,46.0,5.2,78.64,6.2,Female,Tier 1,Fashion,Silver,Credit Card
+10061,28.0,59.8,54.0,7.2,25.6,1.4,Male,Tier 2,Beauty,Silver,Wallet
+10723,18.0,17.1,,12.7,50.03,0.3,,Tier 2,Home,Gold,Credit Card
+10093,48.0,109.9,29.0,0.0,73.19,8.8,Female,Tier 2,Grocery,Silver,Credit Card
+10858,45.0,106.5,83.0,7.4,82.88,4.1,Female,Tier 1,Grocery,Basic,UPI
+10619,18.0,34.5,58.0,,35.57,1.1,Male,Tier 2,Fashion,Gold,Wallet
+10352,29.0,39.2,,9.8,74.87,1.2,Female,Tier 1,Fashion,Silver,Credit Card
+10933,49.0,100.0,25.0,3.5,87.03,5.1,Male,Tier 2,Fashion,Basic,Debit Card
+10281,26.0,64.0,79.0,3.8,,1.3,Other,Tier 2,Grocery,Silver,Credit Card
+10421,34.0,64.9,44.0,,66.26,5.2,Female,Tier 1,Fashion,Gold,Credit Card
+11115,47.0,125.5,59.0,9.8,84.93,8.4,Female,Tier 3,Home,Basic,UPI
+10360,33.0,61.2,64.0,5.3,,4.0,Female,Tier 1,Sports,Silver,UPI
+10423,18.0,38.2,62.0,9.9,64.68,2.9,Female,Tier 1,Grocery,Gold,Cash
+10679,34.0,22.0,63.0,10.1,19.53,1.1,Female,Tier 1,Fashion,Gold,Wallet
+10527,47.0,90.3,100.0,8.1,127.23,7.5,Male,Tier 2,Fashion,Gold,Debit Card
+10478,39.0,77.7,53.0,4.0,58.69,4.7,Female,Tier 1,Sports,Basic,Debit Card
+11095,44.0,53.9,46.0,8.0,87.9,3.4,Male,Tier 1,Sports,Basic,UPI
+10183,45.0,86.4,9.0,6.0,73.68,8.1,Female,Tier 3,Electronics,Silver,Debit Card
+11092,26.0,42.8,54.0,4.9,15.27,3.3,Female,,Electronics,Basic,Debit Card
+10433,38.0,68.1,69.0,5.7,80.7,3.0,Female,Tier 3,Grocery,Platinum,Debit Card
+10111,37.0,75.7,13.0,0.7,86.75,3.5,Male,Tier 2,Home,Silver,Wallet
+10371,51.0,57.5,61.0,4.3,19.37,3.8,Male,Tier 1,Fashion,,Credit Card
+10240,23.0,41.7,82.0,9.4,27.75,0.0,Male,Tier 1,Sports,Silver,UPI
+10709,37.0,63.7,38.0,4.0,58.96,5.5,Female,Tier 2,Beauty,Basic,UPI
+10630,49.0,148.0,58.0,5.2,131.72,6.2,Female,Tier 3,Home,Silver,UPI
+10594,53.0,60.0,74.0,5.4,49.8,3.4,Male,Tier 1,,Silver,Cash
+10486,36.0,109.6,33.0,1.1,117.19,1.7,Male,Tier 2,Home,Basic,UPI
+10701,29.0,32.8,69.0,6.4,16.18,0.0,Male,Tier 1,Home,Basic,Debit Card
+10262,44.0,102.2,68.0,1.2,98.45,4.1,Female,Tier 2,Electronics,Basic,UPI
+10480,47.0,105.2,12.0,4.8,83.0,3.9,Other,Tier 1,Home,Basic,Cash
+10650,,40.1,76.0,10.5,33.41,2.9,Male,Tier 1,Fashion,Basic,UPI
+10340,54.0,126.4,69.0,6.7,81.25,6.9,Female,Tier 3,Electronics,Gold,Wallet
+10669,33.0,69.9,19.0,0.6,75.02,6.1,Male,Tier 3,Home,Basic,
+10552,28.0,73.0,69.0,10.9,5.0,,Male,Tier 3,Fashion,Basic,Debit Card
+10459,57.0,117.2,,10.0,46.2,6.7,Male,,Electronics,Basic,Debit Card
+10184,36.0,128.4,45.0,3.8,70.09,4.8,Male,Tier 3,Fashion,Silver,UPI
+10138,25.0,96.5,20.0,3.2,69.41,4.3,Female,,Sports,Basic,UPI
+11161,18.0,21.4,81.0,5.7,30.76,0.4,Male,Tier 2,Sports,Silver,UPI
+10707,58.0,120.5,54.0,6.3,101.21,9.1,Female,Tier 1,Fashion,Basic,UPI
+10582,29.0,,29.0,4.0,54.13,2.5,Female,Tier 1,Electronics,Platinum,Cash
+10081,43.0,72.7,,5.4,72.08,,Male,Tier 1,Fashion,Silver,UPI
+10769,20.0,38.9,99.0,8.4,24.72,3.3,Male,Tier 3,Sports,Basic,Wallet
+10870,24.0,53.7,83.0,10.6,6.96,1.9,Male,Tier 2,Home,Basic,Credit Card
+10762,18.0,48.0,72.0,5.4,5.0,0.0,Male,Tier 2,Sports,Silver,Cash
+10030,41.0,,61.0,5.3,48.09,1.1,Female,Tier 1,,Silver,Credit Card
+10542,50.0,58.7,66.0,9.5,76.42,2.2,Other,Tier 1,Fashion,Silver,Debit Card
+10166,48.0,82.2,35.0,5.3,80.36,7.8,Male,Tier 3,Sports,Basic,Credit Card
+10249,29.0,81.1,25.0,0.0,106.87,4.6,Male,Tier 3,Fashion,Basic,Wallet
+10308,44.0,83.8,41.0,5.4,10.37,3.8,Male,Tier 2,Electronics,Silver,Credit Card
+10448,33.0,51.4,59.0,,56.6,2.2,Male,Tier 2,Home,Silver,Credit Card
+10347,52.0,104.1,91.0,6.6,117.47,8.9,Female,Tier 2,Fashion,Gold,UPI
+10335,33.0,45.1,69.0,6.4,53.57,0.5,Female,Tier 3,Sports,Gold,Credit Card
+10286,37.0,135.1,21.0,5.2,90.31,5.5,Male,Tier 3,Grocery,Silver,UPI
+10950,44.0,94.5,22.0,8.7,132.04,3.8,Female,Tier 1,Beauty,Silver,Credit Card
+10098,28.0,14.4,84.0,9.8,12.85,3.9,Female,Tier 1,Beauty,Silver,UPI
+10468,44.0,122.7,66.0,3.5,109.34,3.3,Male,Tier 3,Fashion,Basic,Debit Card
+11037,38.0,99.2,42.0,2.0,52.86,6.2,Male,Tier 2,Fashion,Silver,
+10913,51.0,122.3,76.0,3.4,85.73,6.9,Female,Tier 3,,,UPI
+10756,18.0,15.5,100.0,6.3,30.98,6.0,Female,Tier 3,Electronics,Platinum,Debit Card
+10945,36.0,73.8,19.0,3.4,86.16,0.6,Male,Tier 1,Fashion,,Credit Card
+10614,53.0,102.7,77.0,6.3,66.28,4.8,Female,Tier 1,Fashion,Silver,Debit Card
+10802,46.0,98.1,46.0,4.1,71.08,3.6,Male,Tier 2,Fashion,Basic,Cash
+10758,59.0,108.3,73.0,8.4,129.68,9.2,Male,Tier 3,,Silver,UPI
+10689,33.0,41.7,62.0,9.4,36.59,7.2,Male,Tier 1,Home,Basic,UPI
+10066,40.0,,64.0,1.3,6.55,4.8,Female,Tier 3,Sports,Platinum,Cash
+10794,18.0,33.3,73.0,9.6,5.4,2.2,Male,Tier 3,Electronics,Gold,Cash
+10744,28.0,40.4,100.0,5.8,24.44,0.0,Female,Tier 1,Electronics,Basic,Credit Card
+10568,27.0,53.7,67.0,9.4,25.27,1.2,Male,,Grocery,Basic,Cash
+11084,45.0,122.6,61.0,10.2,120.97,4.7,Female,Tier 2,Electronics,Silver,UPI
+11099,52.0,81.3,80.0,4.7,118.77,6.9,Other,Tier 1,Beauty,Silver,UPI
+10303,25.0,50.8,61.0,0.8,64.43,2.2,Male,Tier 3,Fashion,Basic,Wallet
+10255,35.0,24.1,100.0,5.9,51.89,0.9,Male,Tier 3,Grocery,Basic,Wallet
+10959,36.0,95.0,30.0,3.0,80.6,4.4,Female,Tier 2,Home,Silver,UPI
+11024,31.0,49.0,76.0,3.5,71.29,,Male,Tier 2,Sports,Basic,Credit Card
+10313,44.0,66.2,62.0,9.4,48.36,0.0,Male,Tier 1,Grocery,,UPI
+10530,38.0,80.1,15.0,8.3,84.05,7.0,Male,Tier 2,,Gold,UPI
+10222,43.0,109.9,15.0,3.9,,5.2,Male,Tier 1,Fashion,Basic,UPI
+10389,22.0,12.0,77.0,8.6,77.55,1.8,Male,Tier 3,Beauty,Basic,Credit Card
+10236,40.0,123.7,71.0,5.0,108.01,7.0,Male,Tier 1,Electronics,Platinum,UPI
+10810,65.0,105.7,97.0,8.4,99.19,8.3,,Tier 1,Fashion,Basic,Credit Card
+10483,34.0,47.8,,12.6,90.68,0.0,Male,Tier 3,Beauty,Gold,Credit Card
+10713,57.0,104.8,83.0,5.1,101.98,6.2,Other,,Grocery,Silver,UPI
+10306,28.0,80.2,40.0,5.7,80.54,7.1,Female,Tier 1,Electronics,Silver,Credit Card
+11111,28.0,14.4,82.0,5.7,57.99,3.8,Female,Tier 3,Fashion,Silver,Credit Card
+11090,23.0,,26.0,0.0,128.22,8.1,Male,Tier 2,Fashion,Basic,Credit Card
+10772,48.0,37.8,43.0,3.0,69.88,1.5,Female,Tier 3,Grocery,Silver,Credit Card
+10917,30.0,69.4,81.0,7.3,5.0,0.0,Female,Tier 2,Fashion,Gold,UPI
+11139,18.0,49.4,53.0,8.1,44.54,2.6,Male,Tier 1,Electronics,Basic,UPI
+10250,52.0,84.9,29.0,6.7,89.59,7.3,Male,Tier 1,Grocery,Silver,UPI
+10760,51.0,101.8,34.0,4.9,54.27,2.2,Female,Tier 1,,,Cash
+10595,19.0,41.3,93.0,7.6,22.03,0.4,Male,Tier 2,Electronics,Gold,Credit Card
+10072,36.0,74.8,14.0,1.4,,7.8,Female,Tier 2,Beauty,,Debit Card
+10095,56.0,58.8,19.0,1.8,79.85,8.3,Male,Tier 3,Fashion,Basic,UPI
+10546,41.0,101.8,32.0,4.6,93.76,3.7,Female,Tier 2,Fashion,Basic,Wallet
+10034,35.0,88.7,24.0,4.9,120.5,,Female,Tier 2,Sports,Silver,UPI
+10862,23.0,,65.0,8.2,80.79,4.2,Male,Tier 1,Electronics,Basic,Wallet
+10579,55.0,105.4,76.0,7.3,119.95,2.9,Female,Tier 2,Fashion,Basic,UPI
+10449,27.0,30.4,88.0,7.3,9.95,3.9,Female,Tier 1,Grocery,Silver,Cash
+10446,32.0,33.2,71.0,2.6,40.74,3.0,Other,Tier 2,Beauty,Basic,Credit Card
+10260,46.0,61.8,52.0,3.2,71.69,3.4,Female,Tier 3,Home,,Cash
+10205,37.0,12.0,91.0,7.8,30.53,4.2,Male,Tier 1,Beauty,Basic,Debit Card
+10573,31.0,60.2,51.0,,59.23,7.7,Male,Tier 3,Electronics,Basic,UPI
+10824,29.0,45.0,64.0,7.2,40.79,2.9,Male,Tier 2,Home,Basic,Debit Card
+10586,42.0,79.0,31.0,5.4,33.95,0.7,Female,Tier 2,Home,Platinum,Wallet
+10366,47.0,69.2,,3.2,90.27,8.9,Male,Tier 2,Electronics,Basic,Cash
+10812,33.0,12.0,47.0,8.3,55.81,1.2,Female,Tier 3,Electronics,Basic,Credit Card
+10078,27.0,68.3,78.0,3.3,53.64,1.1,,Tier 3,Sports,Silver,Wallet
+10085,26.0,51.8,97.0,6.9,50.27,3.3,Female,Tier 1,Fashion,Basic,Credit Card
+10539,28.0,56.4,67.0,10.7,93.6,0.0,Female,Tier 1,Electronics,Basic,Credit Card
+10083,48.0,98.2,92.0,9.0,124.29,4.4,Male,Tier 2,Fashion,Basic,Credit Card
+10458,42.0,97.4,37.0,0.0,99.1,5.0,Male,Tier 2,Sports,Silver,UPI
+11138,35.0,115.8,25.0,2.3,55.75,4.3,Male,Tier 2,Home,Platinum,Debit Card
+10615,33.0,81.0,3.0,2.4,49.73,5.4,Other,Tier 3,Fashion,Silver,Debit Card
+11186,57.0,115.2,48.0,14.1,114.57,4.1,Male,Tier 3,Home,Gold,Credit Card
+11076,40.0,126.7,24.0,0.0,56.56,5.9,Male,Tier 1,Electronics,Basic,Credit Card
+10737,23.0,19.7,72.0,7.4,14.72,0.4,Female,Tier 3,Fashion,Gold,UPI
+10437,27.0,33.3,82.0,9.1,55.84,2.0,Male,Tier 2,Fashion,Gold,UPI
+10555,32.0,19.6,68.0,4.3,41.12,1.3,Female,Tier 2,Electronics,Platinum,Wallet
+11080,50.0,85.3,32.0,4.1,129.4,8.4,Female,Tier 3,Grocery,Gold,Credit Card
+11062,37.0,64.8,60.0,6.6,87.81,2.2,Male,Tier 3,Electronics,Silver,UPI
+10351,22.0,55.5,24.0,9.1,93.74,4.9,Male,Tier 1,Fashion,Basic,UPI
+10197,32.0,64.5,49.0,4.0,61.31,1.9,Female,Tier 1,Grocery,Gold,Debit Card
+10465,38.0,28.0,53.0,,82.33,2.6,Male,Tier 1,Sports,Silver,Cash
+10589,22.0,32.7,83.0,10.7,26.32,0.0,Female,Tier 2,Beauty,Basic,UPI
+10006,48.0,119.2,84.0,10.5,138.58,10.6,Male,Tier 3,Grocery,Platinum,Wallet
+10311,40.0,87.7,,5.7,82.3,7.9,Male,Tier 2,Fashion,Silver,
+10662,56.0,105.2,78.0,5.6,102.48,7.0,Female,Tier 1,Home,Basic,UPI
+10405,57.0,119.9,63.0,9.2,84.27,9.5,Female,Tier 1,Beauty,Basic,Credit Card
+11196,40.0,23.1,70.0,11.2,5.0,1.7,Female,Tier 2,Electronics,Basic,Debit Card
+11044,39.0,88.1,73.0,5.2,20.25,3.2,Male,Tier 1,Beauty,Silver,UPI
+11058,21.0,35.9,77.0,5.6,58.72,0.3,Female,Tier 2,Beauty,Silver,UPI
+10105,40.0,69.9,31.0,10.2,29.63,,Female,Tier 1,Fashion,Basic,UPI
+10537,26.0,47.9,63.0,3.8,82.52,2.0,Male,Tier 2,Fashion,Gold,Wallet
+10606,73.0,104.4,79.0,10.9,77.67,6.9,Male,Tier 2,Sports,Silver,
+10063,41.0,95.9,56.0,4.5,56.96,0.5,Male,Tier 1,Fashion,Platinum,Credit Card
+10282,29.0,35.2,45.0,11.5,59.62,3.7,Female,Tier 1,Grocery,Basic,Debit Card
+11056,23.0,,63.0,6.3,57.08,4.1,Male,Tier 1,Home,Silver,UPI
+10239,,36.4,75.0,7.0,35.19,0.0,Male,Tier 3,Home,Basic,Wallet
+10224,42.0,130.4,73.0,7.6,106.45,7.4,Female,Tier 2,,Gold,Debit Card
+10146,24.0,32.5,74.0,8.3,16.14,0.9,Female,Tier 1,Home,Silver,UPI
+11119,36.0,55.5,69.0,8.4,29.03,0.8,Male,Tier 3,Electronics,Platinum,Debit Card
+10374,29.0,87.8,39.0,4.0,55.03,6.2,Female,Tier 1,Fashion,Basic,Credit Card
+10119,26.0,95.9,34.0,1.6,92.97,8.0,Female,Tier 3,Grocery,,UPI
+10803,53.0,89.2,78.0,10.0,146.19,6.6,Female,Tier 2,Grocery,Basic,UPI
+10251,46.0,24.6,71.0,6.3,71.75,0.0,Male,Tier 2,Home,Basic,Debit Card
+11157,30.0,24.9,40.0,,45.36,,Male,Tier 1,Sports,Silver,Credit Card
+10010,34.0,120.7,31.0,4.4,83.89,4.5,Male,Tier 2,Grocery,Basic,Debit Card
+10450,36.0,48.4,79.0,4.5,48.08,2.0,Male,Tier 1,Sports,Basic,UPI
+10874,50.0,105.3,43.0,5.5,73.57,,Male,Tier 3,Home,Basic,Debit Card
+10390,48.0,107.0,66.0,10.0,92.25,8.3,Female,Tier 1,Fashion,Silver,UPI
+10966,51.0,87.3,52.0,0.1,89.52,4.1,Male,Tier 1,Sports,Basic,UPI
+10461,37.0,58.2,43.0,7.7,53.92,1.3,Female,Tier 2,,Gold,UPI
+11147,42.0,67.2,61.0,9.1,33.4,0.4,Female,Tier 3,Fashion,Basic,Credit Card
+10145,20.0,108.3,30.0,1.9,113.71,4.0,Male,Tier 1,Fashion,Silver,Credit Card
+10502,,82.4,78.0,6.8,77.81,9.1,Female,Tier 2,Fashion,Basic,UPI
+11108,33.0,86.5,26.0,,106.15,6.4,Male,Tier 1,Fashion,Silver,Credit Card
+10540,32.0,95.3,98.0,9.6,121.68,6.4,Male,Tier 2,Sports,Basic,Credit Card
+10178,54.0,,61.0,5.9,112.82,8.3,Male,Tier 3,Electronics,Basic,Wallet
+11159,51.0,86.4,31.0,,,1.8,Female,Tier 3,Home,Basic,Cash
+11051,28.0,38.1,47.0,7.2,58.34,0.4,Male,Tier 2,Fashion,Silver,UPI
+10584,45.0,99.6,60.0,6.2,122.14,6.7,Male,Tier 2,Grocery,Silver,Cash
+11195,61.0,115.5,58.0,3.8,108.02,11.2,Female,Tier 2,Home,Platinum,Debit Card
+10008,36.0,100.7,83.0,,108.88,6.8,,Tier 1,Grocery,Silver,UPI
+10574,33.0,83.6,58.0,7.5,29.89,2.1,Female,Tier 1,Fashion,Basic,Debit Card
+10843,34.0,66.6,48.0,5.0,79.02,3.2,Female,Tier 1,Grocery,Silver,Credit Card
+10358,29.0,128.2,68.0,3.9,99.44,7.8,Male,Tier 1,Home,Gold,Credit Card
+10330,33.0,85.4,17.0,3.0,72.7,1.8,Female,Tier 1,Home,Basic,UPI
+10705,39.0,129.4,48.0,3.8,82.52,7.2,Male,Tier 3,Sports,Gold,Credit Card
+10830,35.0,16.7,65.0,9.4,16.09,0.0,Male,Tier 1,Electronics,Gold,Wallet
+10259,30.0,65.7,77.0,7.6,32.45,2.6,Male,Tier 1,Home,Gold,UPI
+10891,45.0,85.3,40.0,1.8,75.77,4.9,Other,Tier 2,Grocery,Silver,Cash
+10834,34.0,54.3,48.0,3.9,63.46,0.4,Male,Tier 3,Home,Gold,Cash
+11188,56.0,83.7,76.0,8.5,118.45,6.3,Male,Tier 3,Sports,Basic,UPI
+10905,55.0,99.4,100.0,5.6,73.27,8.3,Female,Tier 3,Electronics,Basic,Wallet
+10526,49.0,86.0,43.0,6.9,68.08,3.9,Female,Tier 1,Home,Silver,UPI
+10814,37.0,,53.0,,52.91,1.8,Male,Tier 2,Grocery,Gold,Credit Card
+10732,22.0,17.6,84.0,9.3,8.08,0.0,Male,Tier 2,Fashion,,UPI
+11032,20.0,68.8,67.0,6.4,78.81,1.7,Male,Tier 1,Grocery,Gold,UPI
+11141,,94.9,42.0,6.8,80.9,2.7,Male,Tier 3,Electronics,Basic,Wallet
+10441,49.0,,92.0,3.4,101.01,5.9,Female,Tier 2,Electronics,Gold,Wallet
+10532,38.0,36.2,30.0,8.7,11.6,4.9,Female,Tier 1,Grocery,Silver,UPI
+10960,36.0,72.0,56.0,12.5,78.01,1.4,Male,Tier 3,Home,Silver,
+10229,31.0,66.5,50.0,4.3,25.82,1.5,Male,Tier 1,,Basic,Cash
+11041,36.0,12.0,76.0,7.8,15.26,4.1,Female,Tier 3,Grocery,Platinum,Debit Card
+10213,31.0,23.3,65.0,8.8,15.11,0.0,Female,Tier 1,Electronics,Silver,UPI
+10080,47.0,118.3,63.0,4.5,75.42,2.3,Female,Tier 2,Fashion,Silver,Cash
+10149,37.0,95.9,30.0,3.8,88.21,5.5,Female,Tier 2,Fashion,Silver,
+10592,47.0,73.7,24.0,4.9,86.42,4.9,Female,Tier 3,Sports,Gold,Wallet
+10708,47.0,108.7,57.0,5.9,116.33,6.6,Male,Tier 2,Fashion,Gold,UPI
+10590,22.0,12.0,,6.7,,1.5,Female,Tier 2,Home,Basic,Debit Card
+10134,37.0,52.5,30.0,5.8,66.46,5.0,Female,Tier 2,Home,Gold,Credit Card
+10782,37.0,111.7,77.0,10.7,112.26,4.1,Male,Tier 3,Sports,Basic,UPI
+10409,30.0,33.6,81.0,7.5,22.09,0.4,Male,Tier 2,Fashion,Platinum,Cash
+10970,30.0,30.8,57.0,8.6,36.18,0.0,,Tier 2,Fashion,Basic,UPI
+10508,38.0,92.8,70.0,9.4,110.48,9.5,Male,Tier 2,Electronics,Basic,UPI
+10877,49.0,112.0,37.0,2.1,124.03,4.6,Female,Tier 1,Grocery,Gold,Credit Card
+10505,37.0,59.2,54.0,7.1,112.06,4.9,Male,Tier 2,Electronics,Silver,Cash
+10719,31.0,62.1,66.0,5.5,24.55,3.1,Male,Tier 1,Fashion,Basic,UPI
+10348,31.0,50.7,100.0,8.0,58.87,0.0,Male,Tier 3,Fashion,Silver,Debit Card
+10387,22.0,65.0,45.0,9.1,63.43,3.6,Female,Tier 1,Electronics,Silver,Cash
+10001,27.0,103.6,74.0,8.2,96.97,3.0,Male,Tier 1,Fashion,Silver,Credit Card
+10361,48.0,94.5,72.0,,111.16,6.0,Female,Tier 2,Beauty,Basic,Cash
+11134,29.0,77.4,54.0,9.2,54.01,2.5,Other,Tier 2,Fashion,Platinum,Credit Card
+10476,40.0,93.4,30.0,2.6,116.23,6.0,Female,Tier 1,Fashion,Silver,Debit Card
+10778,28.0,92.6,94.0,9.3,64.41,2.6,Female,Tier 2,Fashion,Basic,UPI
+10754,50.0,89.2,24.0,6.1,90.49,5.7,Female,Tier 1,Grocery,Basic,UPI
+10173,31.0,22.4,71.0,9.1,8.71,4.9,Male,Tier 1,Fashion,Platinum,Wallet
+10451,22.0,38.1,80.0,9.7,5.0,0.0,Male,Tier 2,Beauty,Platinum,Debit Card
+10126,49.0,92.0,51.0,5.6,69.91,7.6,Male,Tier 2,Electronics,,Credit Card
+10931,43.0,81.5,37.0,4.4,82.97,2.9,Female,Tier 3,Beauty,,Credit Card
+10531,25.0,46.1,63.0,5.7,57.6,4.6,Other,Tier 3,Fashion,Silver,Credit Card
+10091,21.0,30.6,87.0,8.0,29.88,1.7,Female,Tier 2,,Gold,Credit Card
+11162,39.0,86.2,71.0,3.4,66.36,4.1,Female,Tier 1,Grocery,Basic,UPI
+10182,69.0,96.2,67.0,11.2,95.07,3.3,Male,Tier 1,Electronics,,UPI
+11027,57.0,85.7,84.0,9.5,93.39,8.2,Female,Tier 2,Sports,Silver,UPI
+11000,47.0,75.3,29.0,7.2,95.02,6.9,Female,Tier 3,Grocery,,Wallet
+10252,44.0,92.8,62.0,6.1,98.65,4.4,Female,Tier 1,Fashion,,Credit Card
+10070,43.0,93.8,30.0,1.2,93.58,4.1,Male,Tier 3,Grocery,Platinum,UPI
+10132,58.0,144.8,61.0,6.8,127.37,7.5,Female,Tier 1,Sports,Basic,Cash
+10301,43.0,,31.0,4.9,56.13,3.2,Male,Tier 1,Electronics,Basic,Debit Card
+11133,48.0,,88.0,9.8,5.0,1.4,Female,Tier 1,Fashion,Gold,Wallet
+10327,46.0,82.0,55.0,7.7,92.98,4.3,Female,Tier 2,Sports,Platinum,UPI
+11020,34.0,80.0,50.0,1.9,58.12,6.6,Male,Tier 1,Beauty,Basic,UPI
+10500,56.0,147.1,23.0,4.2,101.63,3.8,Male,Tier 3,Sports,Silver,UPI
+10666,33.0,62.9,68.0,10.5,40.61,2.1,Female,Tier 1,Grocery,Basic,Credit Card
+10919,33.0,82.0,38.0,2.2,102.5,7.9,Male,Tier 3,Electronics,Basic,UPI
+10496,36.0,42.0,54.0,6.0,74.88,3.5,Female,Tier 1,Sports,Basic,UPI
+10339,38.0,53.0,57.0,10.8,26.76,0.4,Male,Tier 3,Sports,,Credit Card
+10964,23.0,39.2,81.0,7.3,26.94,4.1,Male,Tier 2,Electronics,Basic,UPI
+10165,34.0,77.5,59.0,8.8,83.29,0.9,Female,Tier 1,Beauty,Basic,Cash
+10029,25.0,12.0,100.0,10.1,37.35,3.5,Male,Tier 1,Home,Basic,UPI
+10517,30.0,97.5,,0.0,80.26,4.9,Female,Tier 1,Grocery,Silver,Credit Card
+10194,47.0,120.1,54.0,2.3,,6.3,Female,Tier 1,Fashion,Basic,Debit Card
+11104,49.0,70.9,83.0,9.9,57.39,4.6,Male,Tier 3,Fashion,Gold,UPI
+10170,53.0,107.6,67.0,8.2,72.66,10.9,,Tier 3,Grocery,Gold,UPI
+11059,36.0,,56.0,5.8,41.79,1.2,Female,Tier 2,Grocery,Silver,UPI
+10174,56.0,75.8,94.0,3.3,59.14,5.0,Female,Tier 3,Home,Basic,
+10519,23.0,51.5,79.0,6.3,24.49,1.3,Male,Tier 3,Sports,Basic,Cash
+10969,32.0,24.1,80.0,8.5,57.54,0.4,,Tier 2,Beauty,Basic,Cash
+10702,43.0,92.1,25.0,4.1,79.18,5.4,Female,Tier 1,Grocery,Platinum,Debit Card
+10492,22.0,86.4,60.0,2.7,40.38,1.9,Male,Tier 3,Grocery,Platinum,Credit Card
+10074,32.0,43.0,97.0,6.3,43.96,1.6,Female,Tier 1,Home,Silver,UPI
+10981,45.0,78.6,80.0,8.1,108.0,4.4,Female,Tier 1,Fashion,Basic,Cash
+10588,37.0,105.6,52.0,3.7,61.12,5.9,Female,Tier 2,Fashion,Basic,UPI
+10235,56.0,70.6,84.0,7.1,88.53,5.5,Female,Tier 1,Electronics,Basic,UPI
+10215,37.0,80.8,54.0,8.0,5.0,0.3,Female,Tier 2,Sports,Basic,Credit Card
+10947,38.0,48.9,51.0,7.4,68.87,2.8,Male,Tier 1,Sports,Gold,UPI
+10133,22.0,55.8,45.0,6.9,76.8,2.6,Male,Tier 1,Electronics,Silver,UPI
+11156,25.0,49.8,80.0,7.9,5.0,2.6,Male,Tier 1,Beauty,Silver,Wallet
+10733,18.0,61.9,74.0,7.2,25.63,0.0,Female,Tier 1,Sports,Gold,UPI
+10941,25.0,93.6,68.0,6.3,13.6,1.4,Female,Tier 2,Grocery,Basic,UPI
+10186,34.0,67.0,73.0,7.4,83.32,4.2,Female,Tier 2,Fashion,Basic,Wallet
+10042,,75.3,83.0,4.1,117.0,5.4,Female,Tier 1,Grocery,Gold,Debit Card
+10109,24.0,43.9,86.0,5.5,49.5,0.0,Male,Tier 3,Grocery,Silver,Debit Card
+10849,32.0,50.7,88.0,7.0,33.1,1.8,Male,Tier 2,Fashion,Silver,Debit Card
+10569,40.0,113.2,37.0,3.7,110.36,3.6,Male,,,Platinum,UPI
+10651,43.0,109.8,30.0,6.0,122.04,4.2,Female,Tier 2,Fashion,Silver,Cash
+11001,,46.7,85.0,7.7,64.07,5.9,Male,Tier 3,Fashion,Basic,Cash
+11166,59.0,103.0,67.0,7.4,93.16,8.7,Female,Tier 2,Sports,Silver,Cash
+10484,51.0,80.8,24.0,5.3,84.82,8.2,Male,Tier 3,Fashion,Basic,UPI
+10469,28.0,55.5,86.0,7.3,27.54,0.7,Male,Tier 1,Fashion,Gold,UPI
+10025,40.0,78.2,44.0,9.9,58.98,1.2,Female,,Electronics,Basic,UPI
+10661,20.0,,68.0,10.1,16.43,0.0,Female,Tier 2,Home,,Debit Card
+10680,30.0,83.1,21.0,2.9,62.03,4.0,Male,Tier 1,Fashion,Basic,Credit Card
+10753,22.0,26.0,87.0,8.7,22.37,0.2,Female,Tier 2,Grocery,Platinum,UPI
+10994,21.0,28.6,84.0,8.1,45.67,0.0,Female,Tier 1,Home,Gold,Wallet
+10367,39.0,36.9,40.0,3.4,86.67,2.4,Male,Tier 1,Electronics,Platinum,Debit Card
+10840,44.0,,54.0,,98.45,4.6,Male,Tier 3,Electronics,Gold,UPI
+11053,27.0,40.1,39.0,,64.51,0.0,Male,Tier 1,Grocery,Silver,Credit Card
+10384,36.0,83.5,4.0,1.3,79.83,5.0,Female,Tier 1,Electronics,Silver,Cash
+10455,30.0,51.6,,10.4,73.6,1.0,Female,Tier 2,Electronics,Silver,Cash
+10265,56.0,90.3,75.0,8.8,90.42,6.7,Male,Tier 1,Sports,Platinum,
+10761,35.0,,42.0,5.1,65.12,2.3,Male,Tier 2,Electronics,Silver,UPI
+10980,30.0,52.1,64.0,9.9,39.92,3.5,Male,,Grocery,Silver,Wallet
+10445,25.0,,66.0,7.6,7.14,5.2,Female,Tier 2,Grocery,Gold,Debit Card
+10396,41.0,107.7,20.0,0.0,66.51,6.3,Female,Tier 1,Home,Basic,Debit Card
+10742,18.0,38.8,78.0,6.4,31.98,3.0,Female,Tier 2,Grocery,Silver,Wallet
+10177,36.0,100.6,10.0,3.8,121.84,3.0,Female,Tier 1,Home,Silver,Debit Card
+10019,45.0,77.4,73.0,5.1,100.45,6.1,Female,Tier 2,Beauty,Basic,Cash
+10949,58.0,101.9,90.0,7.8,120.07,6.0,Female,Tier 3,Home,Platinum,Debit Card
+10815,40.0,49.3,71.0,,5.0,3.0,Male,Tier 2,Home,Silver,UPI
+10596,28.0,73.1,84.0,8.2,28.35,0.0,Male,Tier 1,Electronics,Silver,Cash
+10062,46.0,112.4,60.0,1.6,95.97,5.7,Male,Tier 3,,Silver,Wallet
+10273,23.0,32.1,86.0,10.1,28.24,3.7,Female,Tier 2,Electronics,Silver,Debit Card
+11126,22.0,53.7,47.0,5.0,54.07,3.9,Male,Tier 2,Grocery,Basic,UPI
+10279,40.0,87.6,76.0,7.8,94.34,8.0,Male,Tier 2,Grocery,Silver,Debit Card
+10842,60.0,98.8,90.0,4.2,95.05,3.3,Female,Tier 1,Beauty,Silver,Debit Card
+10369,50.0,123.1,37.0,3.0,79.53,2.5,Female,Tier 2,Grocery,Silver,UPI
+10887,48.0,112.7,21.0,3.9,112.07,6.2,Female,Tier 1,Fashion,Basic,Wallet
+11015,47.0,74.6,25.0,5.9,128.32,5.1,Male,Tier 1,Electronics,Basic,UPI
+10860,41.0,58.8,22.0,,108.3,4.5,Male,Tier 3,Fashion,Basic,Debit Card
+10721,26.0,83.5,26.0,4.8,79.1,3.2,Female,Tier 2,Home,Silver,UPI
+10826,18.0,13.5,100.0,6.3,18.3,0.8,Male,Tier 3,Home,Gold,Cash
+10548,18.0,72.0,86.0,6.2,,3.6,Female,Tier 1,Beauty,Silver,UPI
+10880,29.0,62.6,41.0,9.3,53.69,0.0,Female,Tier 1,Electronics,Platinum,UPI
+10900,38.0,87.0,46.0,6.1,56.68,4.1,Male,Tier 1,Electronics,Basic,Credit Card
+10457,56.0,77.3,75.0,9.0,104.21,8.5,Male,Tier 2,Home,Silver,Debit Card
+10394,41.0,64.0,69.0,6.6,71.15,6.1,Male,Tier 2,Sports,Gold,UPI
+10676,35.0,90.7,41.0,4.1,100.43,5.0,Female,Tier 2,Grocery,Basic,Debit Card
+10912,41.0,84.6,79.0,5.9,121.71,5.3,Male,Tier 2,Grocery,Silver,Credit Card
+10965,54.0,92.9,62.0,9.5,88.35,8.7,Male,Tier 3,Home,Silver,UPI
+10376,39.0,63.1,,9.5,32.67,1.1,Male,,Home,Silver,Credit Card
+10413,27.0,48.0,82.0,13.2,5.0,1.3,Male,Tier 2,Electronics,,Wallet
+10075,32.0,55.9,81.0,11.1,14.24,5.2,Female,Tier 2,Fashion,Gold,Cash
+11122,30.0,57.5,68.0,,30.08,3.2,Female,Tier 1,Grocery,Gold,Debit Card
+10863,56.0,88.5,74.0,7.9,61.46,8.9,Female,Tier 1,,,UPI
+10501,45.0,38.5,58.0,3.3,56.72,1.9,Female,Tier 1,Home,Gold,Cash
+10942,47.0,114.3,94.0,7.5,,3.5,Male,Tier 3,Beauty,Silver,UPI
+10617,41.0,56.4,72.0,8.2,12.12,3.5,Other,Tier 1,Beauty,Basic,UPI
+10115,30.0,51.7,68.0,9.7,77.14,0.0,Male,Tier 1,Home,Basic,UPI
+10418,34.0,46.1,51.0,5.3,35.32,4.9,Female,Tier 2,Electronics,Basic,Credit Card
+10602,34.0,29.2,59.0,9.9,68.0,2.9,Female,Tier 1,Sports,Silver,Debit Card
+10605,44.0,141.6,71.0,7.0,96.83,7.5,Female,Tier 1,Beauty,Basic,Credit Card
+10090,44.0,77.1,42.0,0.0,128.77,5.3,Male,Tier 2,Beauty,Basic,Credit Card
+11149,53.0,80.7,48.0,4.3,110.67,7.4,Female,Tier 2,Home,Basic,UPI
+10499,41.0,77.9,23.0,4.1,78.92,4.3,Male,Tier 1,Fashion,Silver,Cash
+10876,53.0,84.3,59.0,8.3,102.72,10.3,Male,Tier 2,Grocery,Platinum,UPI
+10927,29.0,34.1,100.0,12.5,8.87,3.9,Female,Tier 1,Electronics,Silver,Cash
+10999,61.0,108.9,76.0,5.7,100.15,4.7,Male,Tier 2,Fashion,Basic,
+10012,38.0,,45.0,8.6,,9.8,Male,Tier 1,Fashion,Basic,UPI
+10397,48.0,92.5,90.0,6.9,128.66,7.8,Female,Tier 3,Beauty,Basic,Credit Card
+10755,32.0,43.2,42.0,7.3,12.94,4.2,Male,Tier 2,Fashion,Basic,Credit Card
+10556,18.0,54.4,68.0,9.1,,0.0,Male,Tier 1,Beauty,Basic,Debit Card
+10043,29.0,63.2,32.0,9.8,32.92,5.6,Male,,Sports,Basic,UPI
+10168,42.0,114.8,82.0,5.0,108.74,12.0,Male,Tier 1,Sports,Basic,Debit Card
+10417,37.0,65.1,83.0,7.0,23.41,3.7,Male,Tier 1,Fashion,Basic,Debit Card
+10577,48.0,,70.0,7.4,70.71,5.8,Male,Tier 3,Home,Basic,Debit Card
+10268,20.0,20.2,100.0,10.3,51.02,4.2,Male,Tier 3,Fashion,Basic,UPI
+10808,25.0,50.4,70.0,7.7,77.56,2.4,Other,Tier 3,Electronics,Silver,Credit Card
+10427,18.0,64.6,82.0,8.7,30.45,0.0,Male,Tier 3,Home,Gold,Credit Card
+10691,46.0,83.9,21.0,1.4,94.31,4.7,Female,Tier 2,Beauty,Silver,UPI
+10545,35.0,16.4,99.0,11.5,17.75,0.4,Female,Tier 3,Electronics,Silver,UPI
+11123,57.0,118.2,54.0,7.8,89.75,5.0,Female,Tier 1,Fashion,Silver,Debit Card
+10675,47.0,43.0,54.0,6.2,71.46,3.5,Female,,Grocery,Basic,Cash
+10690,40.0,56.6,29.0,3.2,30.94,0.0,,Tier 2,Electronics,Gold,UPI
+11055,37.0,94.5,70.0,4.0,67.24,7.2,Male,Tier 2,Electronics,Basic,Wallet
+11177,54.0,95.2,28.0,0.0,54.64,7.8,Male,Tier 3,Electronics,Gold,Credit Card
+11033,41.0,75.7,27.0,8.0,78.18,5.8,Female,Tier 1,Fashion,Basic,UPI
+11035,40.0,58.6,49.0,1.3,86.67,3.4,Female,Tier 1,Beauty,Basic,Debit Card
+10258,25.0,25.7,95.0,10.9,25.05,1.2,Male,Tier 3,Fashion,Silver,Debit Card
+10336,26.0,42.5,59.0,3.3,42.67,0.0,Male,Tier 2,Sports,Silver,UPI
+10016,30.0,36.4,59.0,8.6,5.0,1.6,Male,Tier 2,Home,Silver,Debit Card
+10902,26.0,45.1,86.0,8.3,42.59,0.2,Male,Tier 1,Electronics,Silver,Cash
+10325,54.0,,68.0,3.8,106.63,6.6,Female,Tier 2,Grocery,Gold,UPI
+10608,28.0,37.0,86.0,9.2,59.55,0.4,Female,Tier 2,Fashion,Basic,UPI
+11054,26.0,55.0,64.0,7.9,42.74,0.0,Male,Tier 1,Fashion,Silver,UPI
+10791,29.0,,,8.1,30.59,0.7,Female,Tier 3,,Gold,Wallet
+10223,45.0,59.5,50.0,6.4,60.04,4.4,Male,Tier 1,Electronics,Silver,Debit Card
+10180,31.0,72.2,64.0,3.8,54.06,3.1,Male,Tier 2,Electronics,Platinum,UPI
+10100,47.0,83.6,,8.1,115.98,6.2,Male,Tier 1,Fashion,Basic,UPI
+10522,47.0,97.5,32.0,3.8,72.67,2.5,Male,Tier 1,Electronics,Basic,Cash
+10023,48.0,76.0,58.0,4.1,101.45,5.8,Female,Tier 1,Home,Basic,Cash
+10357,25.0,61.2,60.0,5.9,24.82,0.0,Female,Tier 1,Fashion,Basic,Wallet
+10734,46.0,80.2,23.0,4.3,74.75,7.1,Female,Tier 1,Fashion,Gold,Cash
+11094,29.0,21.0,79.0,8.5,19.36,0.0,Female,Tier 1,Home,Basic,Debit Card
+11112,18.0,103.0,50.0,5.4,34.87,4.9,Male,Tier 1,Beauty,Basic,
+10612,37.0,63.7,48.0,7.5,53.32,0.8,Female,,Grocery,Basic,
+11010,32.0,81.5,38.0,5.4,78.65,5.3,Female,Tier 2,Fashion,Basic,Cash
+10341,25.0,41.8,55.0,8.6,53.8,2.0,Female,Tier 2,Fashion,Silver,UPI
+10432,39.0,70.2,45.0,7.6,49.43,0.4,Male,Tier 2,Sports,Gold,UPI
+10962,44.0,97.1,15.0,3.4,63.45,2.5,Male,Tier 2,Sports,Silver,UPI
+10218,18.0,55.4,52.0,8.9,50.6,0.0,Male,Tier 3,Beauty,,Credit Card
+10204,38.0,45.9,84.0,6.1,5.0,2.4,Male,Tier 3,Sports,Basic,Wallet
+10906,33.0,43.3,44.0,6.7,78.92,5.8,Female,Tier 3,Grocery,Basic,UPI
+10923,34.0,33.5,79.0,8.9,52.23,5.1,Male,Tier 2,,Silver,UPI
+10094,42.0,81.1,59.0,1.6,61.86,4.1,Other,Tier 1,Fashion,Silver,Credit Card
+10911,35.0,23.5,46.0,4.8,28.33,7.3,Male,Tier 2,Home,Platinum,Credit Card
+10069,18.0,19.7,69.0,6.1,63.68,0.0,Female,Tier 2,Grocery,Basic,UPI
+10895,30.0,42.2,47.0,5.5,104.27,6.0,Female,Tier 3,Sports,Platinum,UPI
+10285,33.0,63.2,67.0,5.5,94.9,5.3,Male,Tier 2,Electronics,Gold,UPI
+10697,,79.2,59.0,6.7,98.27,0.8,Male,Tier 3,Home,Gold,Credit Card
+10086,18.0,52.7,79.0,8.6,28.52,0.5,Female,Tier 1,Fashion,,UPI
+10435,40.0,48.3,69.0,7.2,9.38,0.7,Female,Tier 2,Electronics,Basic,Credit Card
+10797,28.0,37.1,83.0,12.1,51.44,0.0,Female,Tier 2,Electronics,Gold,UPI
+10154,38.0,83.8,61.0,5.4,,2.7,Male,Tier 2,Home,Basic,Credit Card
+10076,54.0,89.7,13.0,3.9,101.66,4.9,Female,Tier 1,Grocery,Gold,UPI
+11043,31.0,70.8,40.0,3.4,19.69,0.8,Male,Tier 2,Electronics,Basic,UPI
+10581,47.0,89.6,52.0,2.8,75.46,,Female,Tier 3,,Basic,Credit Card
+10447,53.0,93.6,77.0,7.8,143.68,6.8,Male,Tier 2,Home,Gold,Wallet
+10704,56.0,112.8,77.0,10.2,122.86,5.4,Male,Tier 3,Grocery,,Credit Card
+10189,25.0,50.2,53.0,5.3,29.04,0.0,Female,Tier 1,Sports,Basic,Wallet
+10272,26.0,59.7,82.0,5.3,26.77,0.0,Female,Tier 1,Sports,Gold,UPI
+10237,51.0,82.2,28.0,2.4,117.79,5.9,Male,Tier 1,Electronics,Gold,
+10488,37.0,63.8,77.0,11.6,38.94,0.0,Male,Tier 3,Fashion,Basic,
+11160,35.0,29.5,50.0,2.9,62.73,4.3,Male,Tier 3,Electronics,Basic,UPI
+10560,57.0,80.4,37.0,1.2,98.38,1.4,Female,Tier 2,Sports,Silver,Debit Card
+10118,18.0,42.1,63.0,6.1,6.54,2.1,Male,Tier 2,Home,Silver,UPI
+10638,39.0,70.4,27.0,7.1,48.28,4.9,Male,Tier 3,Home,Platinum,Cash
+11128,44.0,40.8,59.0,9.3,17.93,6.1,Female,Tier 1,Fashion,Silver,Wallet
+10751,37.0,43.2,78.0,7.6,10.19,0.0,Female,Tier 3,Beauty,Silver,UPI
+10513,35.0,14.2,41.0,8.8,30.95,1.1,Female,Tier 3,Home,Basic,UPI
+10634,41.0,134.0,9.0,5.6,81.84,3.7,Female,Tier 2,Fashion,Basic,Debit Card
+10786,58.0,96.3,39.0,0.8,76.88,8.1,Male,Tier 3,Home,Platinum,UPI
+11007,44.0,100.4,71.0,9.6,109.6,5.6,Male,Tier 1,Fashion,Basic,Credit Card
+10853,51.0,81.3,89.0,6.8,93.12,8.2,,Tier 2,Fashion,Silver,UPI
+10127,43.0,106.7,42.0,4.2,89.81,9.1,Female,Tier 3,Sports,Gold,Credit Card
+10117,45.0,90.7,46.0,4.3,37.13,1.1,Female,Tier 3,Beauty,Basic,Cash
+10474,35.0,42.2,78.0,9.2,56.04,2.8,Female,Tier 1,Fashion,Basic,Debit Card
+10741,32.0,36.7,78.0,8.7,,0.0,Male,Tier 3,Home,Basic,Debit Card
+10993,54.0,93.8,77.0,5.1,97.57,6.6,Female,Tier 2,Electronics,Basic,UPI
+10058,45.0,52.9,46.0,4.0,17.42,2.9,Female,Tier 3,Electronics,Basic,Wallet
+10604,42.0,45.7,41.0,9.5,32.76,0.1,Female,Tier 1,Fashion,Silver,UPI
+10787,51.0,109.9,69.0,8.6,120.31,,Female,Tier 3,Home,Basic,Debit Card
+10971,21.0,39.0,78.0,7.8,63.7,2.8,Female,Tier 2,Home,Gold,Credit Card
+10657,34.0,82.9,95.0,9.1,101.91,7.0,Male,Tier 2,Fashion,Gold,UPI
+10903,35.0,12.0,78.0,9.2,19.11,2.4,Female,Tier 3,Grocery,Basic,Debit Card
+10922,57.0,123.2,63.0,3.2,108.57,6.9,Female,Tier 3,Grocery,Basic,Cash
+10106,40.0,58.3,57.0,5.7,33.81,3.9,Female,Tier 1,Beauty,Gold,Credit Card
+10636,23.0,32.0,82.0,11.1,59.85,0.0,Female,Tier 1,,Silver,UPI
+10370,42.0,96.7,87.0,4.0,65.76,10.1,Female,Tier 2,Grocery,Gold,Wallet
+10269,20.0,37.0,76.0,11.3,29.8,4.4,Male,Tier 2,Home,Basic,UPI
+10656,40.0,55.2,27.0,0.3,72.02,8.3,Female,Tier 2,Sports,Silver,Credit Card
+10047,49.0,75.8,,3.1,48.9,4.9,Male,Tier 1,Grocery,Basic,UPI
+10350,18.0,17.5,60.0,10.2,44.11,1.8,Male,Tier 2,Home,Basic,Credit Card
+10774,42.0,124.2,65.0,2.1,127.18,7.7,Male,Tier 1,Beauty,Silver,Debit Card
+10196,25.0,64.8,53.0,6.5,53.74,2.8,Female,Tier 1,Sports,Platinum,Debit Card
+10103,20.0,30.1,78.0,6.5,46.17,,Female,Tier 3,Electronics,Basic,Debit Card
+10005,24.0,22.1,85.0,5.2,34.66,0.0,Female,Tier 2,Fashion,Silver,Debit Card
+10620,19.0,42.7,100.0,9.3,41.14,1.0,Male,Tier 1,Electronics,Gold,Cash
+10991,37.0,51.8,80.0,3.6,50.48,3.7,Male,Tier 3,Fashion,Basic,Credit Card
+10053,37.0,91.6,89.0,11.1,127.57,3.9,Male,Tier 3,Beauty,Silver,Debit Card
+10264,34.0,64.4,81.0,8.1,51.66,0.8,Female,Tier 2,Electronics,Basic,Wallet
+11093,45.0,96.3,,4.7,142.44,6.6,Male,Tier 3,Home,Basic,Credit Card
+10444,29.0,12.0,,6.3,26.52,0.0,Male,Tier 1,Sports,Basic,Debit Card
+10972,24.0,32.9,83.0,4.4,22.37,2.8,Other,Tier 3,Grocery,Gold,Credit Card
+10783,36.0,107.0,19.0,6.8,78.25,6.7,Male,Tier 1,Electronics,Basic,Credit Card
+10847,32.0,92.7,52.0,5.0,92.69,6.3,Male,,Home,Basic,UPI
+10692,45.0,84.5,86.0,8.3,135.25,5.5,Other,Tier 3,Sports,Silver,UPI
+10305,40.0,104.6,76.0,5.5,103.26,7.3,Male,Tier 3,Fashion,Basic,UPI
+10342,55.0,101.8,100.0,5.2,151.15,,Female,Tier 2,Fashion,Basic,UPI
+10867,61.0,96.9,71.0,2.6,99.79,8.1,Male,Tier 1,Sports,Silver,Credit Card
+10314,30.0,101.2,36.0,3.2,121.2,5.9,Male,Tier 1,Grocery,Basic,UPI
+10150,30.0,52.5,79.0,6.1,16.57,1.9,Male,Tier 1,Grocery,Silver,UPI
+10125,43.0,62.8,100.0,8.1,71.86,0.3,Female,Tier 3,Fashion,Silver,UPI
+11063,28.0,44.9,70.0,10.6,60.4,2.7,Male,Tier 1,Home,Silver,Debit Card
+10575,44.0,,58.0,7.7,99.85,6.9,Male,Tier 3,Sports,Silver,UPI
+10698,26.0,61.6,71.0,5.1,108.77,0.9,Female,Tier 2,Home,Basic,Wallet
+10665,35.0,76.9,23.0,5.2,73.24,7.8,Male,Tier 2,Electronics,Basic,Credit Card
+10051,18.0,58.0,52.0,8.9,12.91,0.0,Male,Tier 3,Home,Silver,Credit Card
+10727,35.0,60.3,72.0,7.9,26.54,1.5,Female,Tier 3,Sports,Silver,UPI
+10800,33.0,70.2,47.0,2.6,85.41,0.8,Male,Tier 1,Electronics,Basic,Credit Card
+10354,45.0,,46.0,5.1,43.29,2.7,Female,Tier 1,Grocery,Platinum,Debit Card
+11153,,46.0,90.0,8.6,36.28,2.5,Other,Tier 2,Home,Basic,UPI
+10143,43.0,132.4,69.0,8.7,99.23,7.6,Female,Tier 2,Grocery,Silver,UPI
+10471,44.0,100.9,22.0,1.6,92.49,7.4,Female,Tier 2,Sports,Silver,Credit Card
+10654,34.0,57.0,85.0,10.6,31.29,0.0,Female,Tier 2,Grocery,,Debit Card
+10400,33.0,108.0,26.0,3.4,85.76,4.8,Male,Tier 3,Home,Platinum,
+11154,30.0,36.9,73.0,8.8,6.82,0.0,Female,Tier 2,Electronics,Gold,
+10938,18.0,75.1,93.0,11.0,61.86,1.2,Male,Tier 3,Grocery,Gold,UPI
+10321,57.0,78.3,61.0,8.6,111.2,6.2,Female,Tier 2,Fashion,Basic,UPI
+10020,40.0,48.7,54.0,6.2,70.5,3.5,Female,Tier 1,Fashion,Basic,Credit Card
+10685,32.0,74.0,46.0,8.4,33.76,0.0,Male,Tier 1,Grocery,Basic,Cash
+10036,19.0,48.6,98.0,,5.0,3.2,Male,Tier 1,,Silver,
+10825,45.0,98.6,49.0,6.6,73.0,6.8,Female,,,Basic,Cash
+10506,45.0,115.3,41.0,5.3,137.06,11.3,Male,Tier 1,Electronics,Basic,Credit Card
+10828,31.0,23.2,96.0,8.9,23.74,0.2,,Tier 1,Grocery,Gold,UPI
+11071,44.0,82.0,76.0,6.6,,6.7,Female,Tier 2,Grocery,Basic,Debit Card
+10408,49.0,115.4,75.0,6.8,151.65,8.3,Female,Tier 1,Beauty,Silver,Credit Card
+10818,31.0,31.0,59.0,6.6,54.31,3.4,Male,Tier 2,Home,Platinum,UPI
+10538,23.0,12.7,80.0,6.7,63.88,1.1,Female,Tier 2,Grocery,Basic,UPI
+10759,18.0,50.4,57.0,6.7,19.13,0.0,Female,Tier 2,Home,Basic,Credit Card
+11069,18.0,31.9,65.0,8.9,33.73,2.0,Male,Tier 2,Grocery,Silver,Debit Card
+10893,23.0,26.3,69.0,4.2,9.85,0.2,Female,Tier 2,Beauty,Platinum,Credit Card
+10039,30.0,,59.0,8.5,51.01,2.6,Male,Tier 1,Home,Basic,Credit Card
+10176,25.0,49.4,71.0,6.4,63.85,0.0,Male,Tier 1,Electronics,Gold,UPI
+10246,55.0,81.0,78.0,,91.33,7.5,Male,Tier 3,Electronics,Silver,Cash
+10811,18.0,,90.0,11.0,6.31,4.7,Female,Tier 1,Beauty,Gold,UPI
+11085,51.0,95.3,,8.3,111.03,9.6,Male,Tier 2,Fashion,,Credit Card
+11078,36.0,92.8,23.0,,110.3,3.5,Female,Tier 2,Grocery,Platinum,Debit Card
+10785,44.0,137.0,78.0,,104.66,6.2,Male,Tier 1,Grocery,Silver,UPI
+11185,39.0,24.3,63.0,10.8,53.41,0.0,Female,Tier 3,Grocery,Gold,Debit Card
+10490,32.0,62.4,47.0,8.8,62.3,2.9,Female,Tier 2,Beauty,Platinum,Credit Card
+10155,18.0,48.0,84.0,9.1,21.37,,Male,Tier 1,Electronics,Basic,UPI
+10639,33.0,93.4,63.0,,69.12,2.7,Female,Tier 2,Fashion,Platinum,Wallet
+10663,34.0,51.2,84.0,7.0,43.21,2.8,Male,Tier 2,Grocery,Silver,Debit Card
+10854,46.0,126.7,76.0,6.8,103.79,9.3,Male,Tier 3,Sports,Silver,Cash
+10288,46.0,57.8,22.0,3.3,100.8,3.3,Male,Tier 1,Fashion,,Wallet
+10626,50.0,116.9,62.0,2.4,85.83,4.8,Female,Tier 2,Fashion,Basic,UPI
+11200,39.0,,77.0,5.4,62.43,2.0,,Tier 2,Fashion,Silver,UPI
+10686,47.0,117.6,53.0,3.4,48.46,6.7,Male,Tier 2,Fashion,Platinum,UPI
+10873,47.0,124.8,66.0,8.0,112.65,6.7,Male,Tier 3,Sports,Silver,UPI
+10570,23.0,77.0,54.0,9.2,89.57,1.1,Female,Tier 1,Sports,Basic,Debit Card
+11144,51.0,113.1,67.0,5.1,112.59,8.3,Male,Tier 2,Home,Basic,Debit Card
+10735,23.0,74.2,,10.1,24.85,1.1,Male,Tier 2,Grocery,Platinum,Wallet
+10793,49.0,140.1,44.0,3.5,75.02,5.2,Female,Tier 2,Grocery,Silver,Credit Card
+10018,34.0,52.2,100.0,11.2,64.97,2.2,Female,Tier 1,Electronics,Basic,UPI
+10128,23.0,25.4,77.0,5.3,5.0,0.0,Female,Tier 2,Electronics,Platinum,UPI
+10323,49.0,60.4,18.0,0.9,112.12,6.4,Male,Tier 1,Fashion,Basic,Debit Card
+10256,35.0,87.8,51.0,7.4,,0.5,Male,Tier 1,Electronics,Basic,UPI
+10944,34.0,104.7,18.0,3.9,85.86,7.6,Female,Tier 2,Beauty,Basic,Debit Card
+11180,25.0,45.3,77.0,2.4,52.0,0.3,Male,Tier 2,Electronics,Silver,UPI
+10191,66.0,112.0,69.0,9.5,,7.4,Female,Tier 1,Fashion,Platinum,Debit Card
+10116,49.0,100.0,73.0,4.6,73.12,9.3,Female,Tier 1,Fashion,,UPI
+11174,42.0,52.0,68.0,7.2,42.72,,Male,Tier 2,,Basic,Credit Card
+10889,36.0,12.7,59.0,10.2,31.61,1.9,Female,Tier 3,Grocery,,Credit Card
+10607,47.0,123.5,87.0,8.7,89.49,9.5,Other,Tier 3,Electronics,Basic,Debit Card
+10181,43.0,104.2,100.0,6.6,125.97,8.1,Male,Tier 2,Home,Basic,UPI
+10302,27.0,,,9.3,6.77,2.4,Male,,Fashion,Gold,Cash
+10497,61.0,65.6,35.0,4.2,113.35,3.9,Male,Tier 2,Home,Silver,UPI
+10349,42.0,56.7,48.0,5.5,56.72,3.6,Female,Tier 2,Electronics,Basic,UPI
+11036,28.0,49.1,81.0,6.4,65.35,3.1,Female,Tier 2,Electronics,Silver,Wallet
+10983,27.0,62.6,17.0,1.5,98.02,2.9,Female,Tier 1,Grocery,Gold,Debit Card
+10745,38.0,68.7,37.0,3.4,102.63,3.2,Male,Tier 2,Fashion,Platinum,UPI
+11152,54.0,99.5,95.0,7.7,102.48,7.9,Male,Tier 2,Fashion,Basic,UPI
+10518,27.0,74.1,67.0,6.3,40.44,4.1,Female,Tier 3,Beauty,Gold,Wallet
+10373,48.0,75.0,49.0,3.9,93.35,11.7,Female,Tier 3,Electronics,Silver,Credit Card
+10046,53.0,95.4,71.0,6.9,114.04,7.1,Female,Tier 3,Beauty,Silver,UPI
+10477,30.0,89.0,33.0,4.9,98.39,4.8,Female,Tier 3,Electronics,Gold,UPI
+10158,31.0,90.1,65.0,7.3,77.04,0.7,Other,Tier 2,Fashion,Silver,Debit Card
+11047,33.0,12.0,79.0,12.7,5.0,1.5,Female,Tier 1,,Basic,Credit Card
+10172,57.0,110.8,26.0,1.5,,8.2,Female,Tier 3,Fashion,Silver,UPI
+10017,24.0,,64.0,4.7,38.49,2.6,Female,Tier 2,Fashion,Basic,Credit Card
+10512,38.0,64.6,60.0,2.9,85.8,4.4,Female,Tier 2,Home,Platinum,Debit Card
+10049,34.0,27.3,47.0,5.5,71.79,3.4,Male,Tier 1,Fashion,Basic,UPI
+10192,31.0,31.2,71.0,13.0,78.06,0.0,Male,Tier 2,Electronics,Basic,UPI
+10547,37.0,83.3,40.0,0.8,70.66,4.4,Male,,Fashion,Basic,Credit Card
+10516,25.0,45.1,71.0,12.8,26.55,0.0,Female,Tier 1,Fashion,Basic,Credit Card
+10978,39.0,105.8,36.0,5.5,40.49,7.6,Male,Tier 2,Electronics,Platinum,UPI
+10939,45.0,121.9,54.0,8.3,88.87,4.6,Female,Tier 2,Sports,Basic,Wallet
+10829,53.0,106.6,57.0,9.1,112.83,12.3,Male,Tier 2,Fashion,Basic,UPI
+10984,49.0,95.2,49.0,0.0,101.71,5.0,Male,Tier 2,Electronics,Basic,Credit Card
+10481,30.0,80.0,19.0,5.3,85.73,6.4,Female,Tier 3,Grocery,Silver,UPI
+11129,,52.9,59.0,9.9,73.3,2.2,Female,Tier 3,Electronics,Basic,UPI
+10284,39.0,28.8,100.0,6.2,21.1,4.0,Female,,Fashion,Silver,UPI
+11030,42.0,73.2,28.0,5.5,85.75,4.4,Male,Tier 3,Sports,Basic,UPI
+10798,22.0,47.8,83.0,14.0,,0.0,Male,Tier 1,,Silver,Credit Card
+10940,33.0,55.6,89.0,8.5,42.26,4.2,Male,Tier 2,Fashion,Gold,Credit Card
+10226,44.0,116.2,65.0,8.8,99.94,6.8,Male,Tier 2,Home,Basic,Debit Card
+10027,54.0,56.7,,0.0,38.27,4.4,Male,Tier 2,Sports,Basic,Cash
+10283,46.0,67.5,77.0,10.5,13.23,1.9,Female,Tier 1,Sports,Gold,UPI
+11150,51.0,,60.0,6.7,109.09,5.4,Male,Tier 3,Electronics,Gold,UPI
+10438,51.0,109.5,45.0,1.9,63.94,2.5,Female,Tier 2,Home,Silver,UPI
+11168,23.0,54.6,51.0,4.0,58.26,7.5,Female,Tier 3,Grocery,Basic,UPI
+10365,18.0,91.1,35.0,6.1,77.34,4.2,Male,Tier 3,Fashion,Silver,Debit Card
+10230,31.0,50.8,88.0,7.0,27.14,2.3,Female,Tier 2,Electronics,Basic,UPI
+10038,38.0,109.6,66.0,4.2,83.83,7.0,Female,Tier 2,Sports,Silver,UPI
+10670,45.0,98.4,52.0,5.2,55.61,6.6,Male,Tier 3,Beauty,Silver,Cash
+10750,28.0,119.0,75.0,,87.79,3.6,Male,Tier 2,Grocery,Basic,Debit Card
+11181,41.0,53.2,52.0,8.2,50.36,0.0,Female,Tier 1,Grocery,Gold,UPI
+10375,20.0,82.2,79.0,7.2,59.62,0.0,Male,Tier 1,Electronics,Silver,Debit Card
+10470,42.0,74.1,40.0,7.5,118.85,4.5,Female,Tier 2,Home,Silver,Credit Card
+10883,56.0,89.8,78.0,3.7,98.42,1.2,Female,Tier 2,Fashion,Gold,UPI
+11182,19.0,26.3,82.0,4.5,22.32,3.4,Male,Tier 2,Electronics,Gold,UPI
+10688,53.0,88.2,66.0,5.1,94.56,9.5,Male,Tier 2,Fashion,Basic,Credit Card
+10033,32.0,84.0,26.0,3.8,89.93,4.4,Female,Tier 2,Electronics,Gold,Credit Card
+11011,38.0,,70.0,11.1,86.77,4.0,Female,Tier 2,Sports,Platinum,Credit Card
+11176,42.0,43.3,54.0,6.8,64.26,6.0,Male,Tier 3,Fashion,Basic,UPI
+10195,24.0,63.8,84.0,9.8,9.24,0.0,,Tier 3,,Silver,UPI
+11106,31.0,74.9,44.0,9.9,64.03,4.3,Female,Tier 3,Grocery,Silver,UPI
+11114,66.0,101.0,83.0,5.6,97.65,6.4,Male,Tier 3,Fashion,Platinum,Cash
+11064,40.0,67.5,66.0,11.1,59.33,0.3,Female,Tier 1,Sports,Silver,Debit Card
+10504,42.0,119.5,31.0,0.0,88.21,4.1,Male,Tier 2,Electronics,Basic,Cash
+10916,44.0,97.8,77.0,8.9,107.67,12.0,Male,Tier 2,Fashion,Silver,Credit Card
+10977,41.0,85.7,47.0,4.7,66.72,6.6,Female,Tier 2,Home,Basic,UPI
+11183,26.0,66.9,89.0,,67.4,0.0,Male,Tier 3,Beauty,Gold,UPI
+11088,34.0,70.7,69.0,7.9,93.74,2.7,Female,Tier 2,,Silver,UPI
+10801,29.0,46.4,24.0,3.8,47.22,5.9,Male,Tier 3,Fashion,Basic,Debit Card
+10580,32.0,86.7,27.0,0.0,108.19,6.4,Female,Tier 2,Fashion,Silver,Wallet
+10161,29.0,72.1,77.0,5.4,25.7,4.1,Female,Tier 2,Sports,Silver,Credit Card
+10681,18.0,41.6,81.0,11.1,18.95,3.3,Male,Tier 1,Sports,Silver,UPI
+11198,,60.0,95.0,2.4,59.87,2.4,Female,Tier 2,Grocery,Silver,Debit Card
+10163,29.0,36.7,81.0,11.1,49.2,2.8,Male,Tier 2,Fashion,Silver,UPI
+10822,33.0,33.4,50.0,5.8,30.69,3.3,Male,Tier 1,Home,Silver,UPI
+10706,37.0,42.8,52.0,7.5,34.96,2.9,Male,Tier 2,Electronics,Basic,Credit Card
+11009,33.0,31.4,59.0,5.4,29.29,2.3,Male,Tier 2,,Basic,Credit Card
+10878,47.0,76.7,2.0,0.0,67.61,5.8,Male,Tier 2,Home,Silver,Credit Card
+10896,42.0,98.9,75.0,7.4,115.52,9.8,Other,Tier 1,Fashion,Basic,Debit Card
+10914,51.0,67.0,65.0,7.8,94.3,9.8,Other,Tier 3,Grocery,Basic,
+11199,39.0,69.4,36.0,6.5,75.85,7.2,Male,Tier 3,Beauty,Basic,UPI
+10153,25.0,38.2,89.0,4.7,5.0,0.0,Male,Tier 2,Grocery,Silver,Cash
+10979,57.0,88.4,29.0,6.8,42.66,4.0,Male,Tier 3,Fashion,Basic,Cash
+11003,50.0,38.5,35.0,7.4,63.78,1.4,Male,Tier 1,Fashion,,UPI
+10510,31.0,12.0,98.0,9.8,9.92,0.3,Female,Tier 1,Sports,Basic,Debit Card
+10112,27.0,,100.0,7.5,5.0,0.3,Female,Tier 1,Home,Basic,UPI
+10227,22.0,23.0,71.0,5.1,28.22,0.0,Male,Tier 2,Grocery,Basic,Credit Card
+10986,52.0,88.5,61.0,6.7,121.87,8.3,Female,Tier 2,Sports,Platinum,Wallet
+10852,28.0,46.4,66.0,7.6,,3.8,Female,Tier 2,Sports,Gold,Credit Card
+10104,56.0,128.8,,6.3,120.82,8.2,Other,Tier 2,Sports,Basic,UPI
+10422,18.0,39.7,69.0,9.0,77.64,0.6,Male,Tier 3,Fashion,Silver,Credit Card
+10420,45.0,124.2,53.0,13.6,79.24,3.4,Female,Tier 1,,Silver,UPI
+10625,53.0,109.0,62.0,5.0,90.77,6.3,Female,Tier 2,Home,Basic,UPI
+10587,21.0,16.9,72.0,7.3,32.12,0.1,Male,Tier 2,Fashion,Gold,Credit Card
+11061,42.0,155.7,98.0,2.8,,8.8,Male,Tier 2,,Gold,Debit Card
+10920,36.0,81.5,58.0,3.6,46.68,0.6,Male,Tier 2,Sports,Gold,UPI
+10673,53.0,107.5,75.0,5.7,97.92,4.4,Male,Tier 2,Electronics,Silver,Cash
+10120,41.0,57.4,49.0,,30.77,3.1,Female,Tier 1,Sports,Platinum,Credit Card
+10054,18.0,46.6,45.0,5.2,21.75,2.3,Female,Tier 2,Beauty,Gold,Wallet
+10152,66.0,,60.0,7.2,136.95,7.0,Male,Tier 1,Beauty,Silver,Credit Card
+10404,28.0,69.5,63.0,6.1,9.91,2.0,Male,Tier 3,Electronics,Silver,Credit Card
+11189,27.0,56.6,85.0,4.5,58.6,3.2,Male,Tier 2,Home,Basic,Cash
+10208,42.0,69.5,36.0,2.4,14.36,4.2,Female,,Fashion,Basic,UPI
+11135,47.0,100.8,87.0,8.0,101.24,6.0,Female,Tier 2,,,Cash
+10659,45.0,65.2,100.0,5.1,86.22,3.3,Male,Tier 3,Beauty,Basic,Debit Card
+11097,18.0,39.8,55.0,11.1,55.34,0.0,Male,Tier 1,Fashion,Silver,Debit Card
+10233,56.0,127.3,49.0,6.2,123.66,8.1,Female,Tier 2,,,UPI
+10009,26.0,35.9,83.0,7.8,27.6,0.8,Female,Tier 2,Fashion,Gold,Debit Card
+10160,22.0,25.6,68.0,2.6,49.18,4.7,Female,Tier 3,Electronics,Basic,Credit Card
+10037,18.0,30.0,92.0,8.6,36.95,3.2,Female,Tier 3,Electronics,Silver,Credit Card
+10453,58.0,31.7,76.0,3.8,84.93,5.7,Other,,Electronics,Gold,Cash
+10652,47.0,94.8,91.0,3.4,117.82,1.5,Other,Tier 1,Sports,Basic,
+10254,35.0,54.7,81.0,7.4,17.44,0.0,Male,Tier 1,Electronics,Silver,Debit Card
+10304,31.0,87.1,55.0,5.0,109.89,7.2,Female,Tier 1,Beauty,Basic,UPI
+10897,18.0,39.9,83.0,9.3,31.76,0.7,Female,Tier 2,Grocery,Basic,Credit Card
+11049,61.0,107.3,66.0,8.3,96.18,8.2,Female,Tier 2,Beauty,Silver,Debit Card
+10881,31.0,100.7,33.0,5.5,77.79,4.5,Female,Tier 1,Electronics,Basic,Credit Card
+10572,58.0,55.7,63.0,4.7,136.05,5.0,Female,Tier 3,Sports,Gold,Debit Card
+10624,29.0,120.5,27.0,2.4,91.27,6.7,Male,Tier 2,Beauty,Silver,Credit Card
+11145,52.0,101.8,21.0,4.6,97.81,4.5,Male,Tier 2,,Gold,Credit Card
+11031,36.0,68.5,66.0,3.3,70.32,5.2,Male,Tier 3,Grocery,Silver,Debit Card
+11146,44.0,73.3,40.0,6.0,97.35,5.5,Female,Tier 3,Home,Basic,Credit Card
+10263,49.0,116.4,44.0,2.7,84.34,6.5,Male,Tier 3,Beauty,Gold,Cash
+10611,44.0,60.1,40.0,5.7,44.92,2.8,Female,Tier 1,Grocery,Gold,Cash
+10298,45.0,92.4,,8.8,115.5,6.7,Female,Tier 2,Grocery,Basic,Credit Card
+10990,42.0,90.5,77.0,9.5,120.54,9.2,Male,Tier 3,Home,Gold,UPI
+10415,18.0,46.4,88.0,4.7,39.12,4.2,Male,,Grocery,Gold,UPI
+10151,56.0,107.2,61.0,,114.65,,Female,Tier 3,Home,Gold,Credit Card
+10946,29.0,30.0,86.0,6.7,83.21,0.0,Female,Tier 2,Beauty,Basic,Wallet
+10473,18.0,48.0,100.0,6.6,51.81,5.1,Female,Tier 1,Fashion,Silver,Credit Card
+10953,28.0,35.1,89.0,8.5,26.79,2.6,Male,Tier 1,Home,Silver,Debit Card
+10988,33.0,45.6,69.0,9.2,72.72,1.1,Female,Tier 3,Home,Silver,UPI
+10779,25.0,53.9,54.0,6.8,37.88,4.5,Male,Tier 2,Electronics,Silver,Cash
+10641,36.0,53.2,74.0,6.0,70.84,0.3,Male,Tier 1,Electronics,Basic,Credit Card
+11190,37.0,27.3,35.0,6.4,57.96,0.5,Female,Tier 2,Electronics,Silver,UPI
+11143,66.0,101.7,78.0,7.1,,4.2,Female,,Fashion,Silver,Wallet
+10551,34.0,98.4,21.0,2.9,42.59,4.1,Male,Tier 2,Grocery,Basic,Wallet
+10640,48.0,77.1,100.0,7.0,109.9,4.2,Female,Tier 2,Electronics,Platinum,Wallet
+10936,39.0,40.7,71.0,4.4,5.0,5.1,Male,Tier 1,Fashion,Basic,Wallet
+10929,36.0,49.1,45.0,4.9,24.6,4.4,Female,Tier 2,Fashion,Basic,UPI
+10489,39.0,82.6,61.0,9.3,47.92,3.0,Other,Tier 2,Electronics,,UPI
+10820,25.0,48.2,68.0,6.2,65.79,0.0,Female,Tier 1,Sports,Silver,Debit Card
+10711,42.0,127.8,78.0,7.6,148.84,7.0,Male,Tier 3,Fashion,Basic,Credit Card
+11081,31.0,57.9,77.0,11.7,22.64,1.8,Female,Tier 2,Home,Basic,Debit Card
+10148,41.0,88.7,64.0,,,6.3,Female,Tier 2,Electronics,Gold,UPI
+10147,33.0,81.2,39.0,1.3,78.98,3.8,Female,Tier 1,Grocery,Basic,Cash
+11175,50.0,107.5,43.0,3.5,157.46,2.4,Male,Tier 2,Electronics,Basic,Cash
+10963,45.0,48.5,75.0,4.7,5.0,4.0,Male,Tier 1,Grocery,Gold,
+10346,52.0,,51.0,8.3,73.17,5.5,Female,Tier 1,Electronics,Silver,Debit Card
+10403,42.0,72.2,58.0,2.8,142.65,5.7,Female,Tier 1,,Platinum,UPI
+10932,48.0,103.2,13.0,7.8,66.3,4.2,Male,Tier 3,Electronics,Basic,Wallet
+10955,53.0,125.4,68.0,,97.68,4.3,Male,Tier 1,Home,Platinum,UPI
+11125,50.0,93.6,29.0,5.0,103.43,4.2,Female,Tier 2,Fashion,Basic,Cash
+10660,47.0,78.3,15.0,2.9,93.63,8.7,Male,Tier 2,Fashion,Gold,Debit Card
+10464,55.0,126.6,41.0,2.4,60.06,2.1,Female,Tier 1,Home,Platinum,Credit Card
+10187,40.0,61.8,28.0,,70.88,8.2,Female,Tier 2,Electronics,Silver,UPI
+10609,25.0,57.4,,5.4,87.72,2.5,Male,Tier 1,Fashion,Basic,Wallet
+10144,45.0,64.5,63.0,3.4,108.81,0.0,Male,Tier 3,Electronics,Basic,Debit Card
+10752,18.0,105.5,31.0,2.1,59.78,4.5,Male,Tier 3,,Silver,Credit Card
+10982,45.0,100.8,72.0,8.9,131.39,6.8,Male,Tier 1,Sports,Gold,
+10198,58.0,105.8,83.0,8.4,91.0,6.2,Male,Tier 2,Electronics,,Credit Card
+10884,46.0,67.7,32.0,1.1,26.44,3.5,Male,Tier 3,Fashion,Basic,Debit Card
+10280,63.0,87.8,98.0,3.0,131.98,4.8,Male,Tier 3,Fashion,Gold,UPI
+10294,28.0,20.9,78.0,7.6,32.27,0.3,Male,Tier 3,Grocery,Basic,Wallet
+11089,47.0,126.9,38.0,4.4,96.49,4.4,Female,,Beauty,Silver,UPI
+10401,34.0,82.2,29.0,1.0,,4.5,Male,Tier 1,Sports,Silver,UPI
+10123,18.0,39.9,61.0,9.0,49.1,0.7,Female,Tier 2,Fashion,Gold,Debit Card
+10203,33.0,95.6,45.0,2.1,99.74,4.6,Male,Tier 1,Home,Basic,UPI
+10836,53.0,50.5,37.0,4.8,88.44,,Male,Tier 2,Home,Silver,Cash
+10247,32.0,28.0,59.0,7.2,41.24,4.6,Female,Tier 1,Electronics,Platinum,UPI
+11140,32.0,36.6,59.0,5.8,77.69,3.6,Male,Tier 3,Fashion,Basic,Credit Card
+10385,46.0,89.0,31.0,3.0,99.11,7.0,Male,,Electronics,Silver,UPI
+10855,,78.2,83.0,8.6,34.95,4.6,,Tier 2,Home,Basic,Wallet
+10220,41.0,98.1,51.0,7.2,76.61,4.6,Female,Tier 1,,Gold,Debit Card
+10642,36.0,96.7,68.0,9.5,75.43,8.7,Male,Tier 2,Electronics,Gold,Cash
+10002,35.0,118.6,55.0,3.8,111.87,7.0,Male,,Grocery,Silver,UPI
+10113,37.0,55.4,17.0,5.1,130.22,9.8,Male,Tier 1,Home,Platinum,UPI
+10699,46.0,102.5,48.0,3.2,5.0,1.0,Male,Tier 1,Sports,Silver,
+10952,25.0,53.5,91.0,8.0,13.47,0.6,Male,Tier 1,Home,Basic,Credit Card
+11079,24.0,59.2,67.0,5.5,7.65,3.8,Male,Tier 1,Fashion,Basic,Debit Card
+10442,38.0,40.0,74.0,8.0,50.41,3.0,Female,Tier 1,Electronics,,UPI
+10664,39.0,13.6,100.0,8.7,26.48,1.1,Male,Tier 1,Fashion,Basic,UPI
+11197,40.0,50.9,,7.6,30.02,0.0,Male,Tier 1,Electronics,Basic,Credit Card
+10318,40.0,54.0,75.0,4.1,111.58,2.7,Female,Tier 2,Beauty,Basic,Credit Card
+10649,37.0,50.4,63.0,4.3,53.66,1.0,Other,Tier 1,Electronics,Gold,UPI
+10710,32.0,105.9,58.0,2.1,48.78,4.4,Female,Tier 1,Grocery,Silver,Credit Card
+10973,29.0,33.6,65.0,9.5,16.03,0.0,Male,Tier 3,Grocery,Basic,UPI
+10628,27.0,67.3,90.0,5.4,69.8,0.0,Male,Tier 1,Fashion,Gold,UPI
+10633,24.0,16.2,82.0,9.5,26.82,,Male,Tier 1,Electronics,Silver,Debit Card
+11172,36.0,34.0,55.0,2.9,110.17,2.8,,Tier 2,Fashion,Basic,Debit Card
+11107,30.0,12.0,42.0,,36.92,2.5,Female,Tier 2,Beauty,Platinum,Debit Card
+10796,37.0,79.4,59.0,0.0,119.03,5.1,Male,Tier 2,Beauty,Silver,UPI
+10646,59.0,118.3,67.0,8.1,,7.8,Female,Tier 1,Sports,Basic,Debit Card
+11013,46.0,103.3,19.0,3.3,97.33,4.1,,Tier 2,Fashion,Platinum,Credit Card
+10557,50.0,79.0,23.0,4.5,108.44,2.9,Male,Tier 1,Sports,Basic,Credit Card
+10682,18.0,31.3,78.0,6.9,32.43,3.5,Female,,Fashion,Gold,UPI
+10578,47.0,80.8,100.0,5.9,69.3,4.1,Female,Tier 2,,Gold,Debit Card
+10525,26.0,30.9,72.0,10.5,15.1,2.0,Female,Tier 1,Electronics,Basic,Credit Card
+11060,29.0,40.4,67.0,5.1,71.88,6.6,Male,Tier 2,Fashion,Basic,UPI
+10541,53.0,97.6,67.0,10.3,108.59,7.2,Female,Tier 1,Fashion,Basic,UPI
+10749,55.0,134.1,73.0,3.6,109.05,6.7,Female,Tier 2,Home,Gold,UPI
+11110,34.0,47.9,80.0,8.5,33.07,2.7,Female,Tier 1,Electronics,Basic,UPI
+10485,26.0,52.2,76.0,9.2,22.02,1.2,Male,Tier 1,Electronics,Silver,UPI
+10096,,23.5,55.0,5.0,79.23,0.9,Female,Tier 1,Fashion,,Debit Card
+11021,37.0,103.7,68.0,6.9,81.07,6.7,Female,Tier 1,Home,Gold,UPI
+10564,31.0,63.0,51.0,3.7,63.27,6.0,Female,Tier 2,Electronics,Basic,Credit Card
+10743,51.0,118.7,76.0,5.9,94.22,8.1,Male,Tier 3,Electronics,Basic,
+10864,18.0,,36.0,0.0,5.0,4.8,Male,Tier 3,Grocery,Basic,Debit Card
+10892,56.0,111.2,100.0,6.6,105.25,7.2,Male,,Beauty,Basic,Credit Card
+11039,43.0,79.2,31.0,4.5,69.18,6.5,Male,Tier 1,Beauty,Gold,Credit Card
+10207,18.0,78.9,72.0,8.1,61.17,2.9,Female,Tier 1,Grocery,Basic,Cash
+10393,29.0,69.5,44.0,4.1,72.76,2.6,Female,Tier 2,Grocery,Basic,Credit Card
+10795,25.0,12.0,72.0,7.2,70.17,2.9,Male,Tier 1,Electronics,Gold,Debit Card
+10871,36.0,49.3,82.0,5.5,63.79,4.7,Female,,,Platinum,UPI
+10398,43.0,62.9,51.0,0.0,125.62,4.3,Male,Tier 3,Electronics,Silver,Debit Card
+10767,,50.0,100.0,6.9,52.2,0.4,Male,Tier 1,Beauty,Basic,Credit Card
+11100,25.0,13.1,68.0,9.6,26.43,1.8,Male,,Electronics,,UPI
+11029,27.0,43.7,58.0,4.5,48.9,4.1,Female,Tier 1,Fashion,Gold,UPI
+10643,31.0,12.0,78.0,5.0,28.8,0.0,Female,Tier 1,Grocery,Silver,Credit Card
+10613,40.0,90.9,78.0,7.0,117.88,,Female,Tier 2,Home,Gold,UPI
+10961,35.0,74.4,70.0,5.8,54.34,5.7,Female,Tier 3,Sports,Basic,UPI
+10726,31.0,55.4,84.0,6.9,72.05,2.7,Female,Tier 3,Fashion,Silver,UPI
+10684,33.0,101.4,39.0,2.9,87.11,6.3,,Tier 3,Grocery,Basic,Wallet
+10099,33.0,35.2,72.0,10.0,35.42,3.8,Male,Tier 3,Fashion,Basic,Debit Card
+10805,24.0,21.5,76.0,8.2,70.91,0.0,Male,Tier 2,Home,Gold,Credit Card
+10407,42.0,109.4,10.0,4.6,98.74,0.3,Female,Tier 2,Electronics,Silver,UPI
+10503,53.0,114.2,60.0,3.7,119.8,6.7,Female,Tier 3,Fashion,Platinum,Credit Card
+11072,27.0,67.5,38.0,1.1,28.31,2.4,Male,Tier 3,Electronics,Basic,UPI
+11057,52.0,105.1,57.0,6.2,107.73,4.5,Male,Tier 2,Grocery,Basic,Credit Card
+10930,42.0,68.0,41.0,,75.71,3.2,Other,Tier 3,Fashion,Gold,UPI
+10780,34.0,109.6,65.0,4.4,137.57,7.4,Male,Tier 2,Fashion,Basic,Debit Card
+10201,32.0,78.4,54.0,4.1,90.51,2.9,Female,Tier 2,Sports,Basic,Cash
+10135,,48.1,40.0,6.2,76.97,3.1,Female,Tier 2,,Silver,UPI
+11052,27.0,39.2,100.0,7.6,17.45,2.3,Female,Tier 3,Fashion,Silver,Wallet
+10041,37.0,76.4,33.0,,19.31,4.5,Female,Tier 3,Sports,Basic,UPI
+11018,53.0,110.8,,3.6,92.69,3.8,Female,Tier 2,Electronics,Basic,Credit Card
+10231,18.0,12.0,57.0,9.4,21.97,0.0,Female,Tier 2,Electronics,Silver,Credit Card
+10379,44.0,77.0,20.0,1.9,98.69,4.7,,Tier 1,Electronics,Basic,Credit Card
+10289,34.0,81.2,36.0,7.9,77.16,4.5,Male,Tier 2,Fashion,Silver,Credit Card
+10419,31.0,47.0,73.0,8.4,48.01,2.8,Other,Tier 1,Home,Silver,UPI
+10392,22.0,16.4,50.0,6.6,27.84,1.8,Female,Tier 1,Sports,Basic,Credit Card
+10593,56.0,101.6,37.0,,98.82,6.6,Male,Tier 2,Grocery,Silver,UPI
+11087,27.0,29.5,42.0,,66.42,1.7,Male,Tier 1,Grocery,Basic,UPI
+10648,26.0,85.6,36.0,5.8,61.2,3.6,Other,Tier 2,Fashion,Platinum,UPI
+10521,46.0,105.0,86.0,7.7,119.57,5.5,Female,Tier 1,Home,Silver,UPI
+10065,39.0,57.7,72.0,8.3,,1.1,Male,Tier 2,Grocery,Basic,Debit Card
+10015,45.0,92.8,40.0,2.8,72.82,6.7,Female,Tier 1,Electronics,Silver,UPI
+11065,59.0,125.8,22.0,2.1,79.23,4.2,Female,Tier 2,Electronics,Silver,Cash
+10493,38.0,56.9,67.0,6.6,57.84,0.8,Male,Tier 3,Fashion,Basic,Cash
+10380,34.0,26.0,65.0,7.9,37.3,1.8,Female,Tier 2,Fashion,Basic,UPI
+10188,31.0,36.1,69.0,,,1.3,Female,,Beauty,Platinum,Credit Card
+10764,,45.4,85.0,9.0,27.3,0.0,Female,Tier 1,,Silver,Cash
+10217,37.0,20.2,83.0,9.8,32.8,1.4,Female,Tier 3,Fashion,Basic,Wallet
+10792,34.0,78.0,21.0,3.4,95.76,2.2,Female,Tier 1,Fashion,Basic,Credit Card
+11077,45.0,93.7,76.0,4.2,57.8,0.6,Male,Tier 3,Home,Platinum,UPI
+10879,50.0,62.7,54.0,7.0,71.34,4.5,Male,Tier 3,Grocery,Silver,UPI
+10338,30.0,38.0,64.0,9.0,39.21,0.0,Female,Tier 1,Fashion,,UPI
+10720,52.0,95.6,66.0,10.1,96.22,10.0,Female,Tier 3,Grocery,Gold,Credit Card
+10296,54.0,113.1,78.0,7.1,83.36,6.9,Female,Tier 2,Electronics,Gold,Debit Card
+11017,52.0,62.1,50.0,4.9,90.41,3.5,Male,Tier 3,Fashion,Basic,Debit Card
+10456,21.0,53.2,78.0,9.8,29.9,4.2,Male,Tier 2,Electronics,Platinum,UPI
+10816,55.0,111.8,53.0,9.3,139.25,8.0,,Tier 2,Home,Basic,Wallet
+10270,18.0,38.1,67.0,8.4,71.78,3.0,Female,Tier 2,Home,Silver,Cash
+10996,36.0,95.0,14.0,0.0,80.8,5.1,Male,Tier 2,Fashion,Basic,UPI
+10202,54.0,88.1,88.0,7.3,117.03,7.2,Female,Tier 2,Electronics,Gold,UPI
+10162,59.0,117.3,91.0,9.5,73.06,9.8,Female,Tier 1,Fashion,Basic,Debit Card
+10730,25.0,77.9,50.0,1.8,98.72,4.3,Male,Tier 2,Sports,Gold,Wallet
+10402,46.0,92.5,61.0,5.5,97.38,4.1,Male,Tier 2,Electronics,Silver,Wallet
+10703,25.0,42.6,67.0,,22.8,1.2,Male,Tier 2,Home,Basic,Debit Card
+11130,48.0,109.3,62.0,9.6,92.97,7.4,Female,Tier 1,Sports,Silver,Credit Card
+10566,35.0,52.4,41.0,6.7,5.0,0.8,Female,Tier 1,Electronics,Gold,Debit Card
+11022,35.0,65.7,,9.4,63.88,0.6,Male,Tier 3,Beauty,Basic,Debit Card
+11026,46.0,82.8,26.0,6.0,58.31,5.9,Male,Tier 1,Electronics,Basic,Debit Card
+11105,18.0,63.6,100.0,9.5,30.12,0.8,Male,Tier 1,Electronics,Basic,UPI
+10206,35.0,46.4,89.0,,77.83,2.8,Male,Tier 2,Grocery,Basic,Credit Card
+10035,54.0,80.4,7.0,2.0,89.47,3.5,Other,Tier 2,Beauty,Platinum,
+10776,45.0,140.5,69.0,4.3,82.92,8.5,Male,Tier 1,Fashion,,Credit Card
+10509,43.0,72.7,30.0,1.6,88.6,7.6,Male,Tier 2,Sports,Silver,UPI
+11184,21.0,56.9,61.0,6.5,44.46,2.1,Female,Tier 2,Sports,Gold,Credit Card
+10092,30.0,59.6,60.0,8.2,69.18,2.4,Female,Tier 1,Fashion,Silver,UPI
+10898,41.0,18.3,77.0,9.0,5.0,0.0,Female,Tier 1,Fashion,Gold,Cash
+10565,36.0,33.7,52.0,6.7,82.96,4.3,Male,Tier 1,Home,Gold,Credit Card
+10777,25.0,54.6,26.0,5.8,24.89,2.8,Male,Tier 3,Beauty,Silver,Cash
+10242,57.0,88.8,35.0,3.5,69.13,6.5,Male,Tier 2,Grocery,Silver,Cash
+10014,52.0,92.4,75.0,4.1,92.58,6.8,Male,Tier 2,Electronics,Platinum,UPI
+10316,56.0,100.2,36.0,1.5,37.58,4.4,Male,Tier 2,Sports,Silver,UPI
+10601,34.0,92.5,29.0,3.6,112.75,8.3,Female,Tier 3,Grocery,Basic,Debit Card
+10388,45.0,97.9,100.0,6.8,87.03,8.4,,Tier 2,Grocery,Basic,Wallet
+10167,36.0,,62.0,8.5,101.88,7.1,Female,Tier 1,Beauty,Silver,Credit Card
+10841,18.0,45.7,77.0,8.3,46.76,1.9,Male,Tier 3,Sports,Basic,UPI
+10021,35.0,70.3,59.0,5.6,5.0,3.4,Male,Tier 3,Beauty,Basic,Wallet
+10647,18.0,80.5,78.0,10.2,5.0,2.4,Male,Tier 3,,Basic,UPI
+11155,53.0,58.2,59.0,6.5,47.08,7.0,Female,Tier 2,Beauty,Platinum,Debit Card
+10832,38.0,77.1,59.0,,97.26,2.0,Male,Tier 2,Home,Basic,Credit Card
+10563,43.0,119.4,86.0,11.4,125.23,6.6,Male,Tier 3,Electronics,Basic,Credit Card
+11171,38.0,100.5,27.0,0.0,,8.1,Male,Tier 3,Home,Basic,Debit Card
+10687,37.0,109.9,28.0,2.6,,6.8,Female,Tier 3,Grocery,,UPI
+10958,42.0,86.4,36.0,4.8,53.7,7.3,Male,Tier 2,Fashion,Silver,UPI
+10190,30.0,12.0,89.0,4.5,27.5,1.6,Female,Tier 2,Electronics,Platinum,Cash
+10976,45.0,28.7,65.0,8.0,53.0,6.0,Male,Tier 3,Electronics,Silver,UPI
+10700,50.0,95.1,44.0,2.7,82.85,4.8,Male,Tier 2,Grocery,Basic,Debit Card
+10511,25.0,40.1,61.0,7.0,5.0,1.6,Female,Tier 3,Sports,Silver,UPI
+11083,38.0,97.4,71.0,9.1,117.57,7.4,Male,Tier 2,Electronics,Basic,Cash
+10475,27.0,,68.0,6.9,49.24,0.7,Male,Tier 1,Electronics,Basic,Credit Card
+10857,35.0,83.7,71.0,11.1,52.17,6.0,,Tier 2,Fashion,Basic,Wallet
+10748,46.0,113.9,33.0,3.0,76.09,5.0,Male,Tier 1,Fashion,Silver,Cash
+10253,60.0,91.9,31.0,,84.82,5.0,Female,Tier 1,Home,Basic,Credit Card
+10022,31.0,80.9,60.0,0.0,97.5,6.7,Male,Tier 1,Grocery,Silver,Debit Card
+10460,44.0,39.4,33.0,6.4,59.51,3.7,,Tier 1,Electronics,Basic,UPI
+10277,37.0,102.6,13.0,3.0,109.99,3.8,Male,Tier 2,Grocery,Basic,Debit Card
+10956,57.0,118.9,48.0,8.0,76.31,8.5,Female,Tier 3,Electronics,Platinum,Credit Card
+10386,54.0,118.5,71.0,4.1,105.2,7.9,Female,Tier 2,Grocery,Platinum,UPI
+10806,33.0,16.6,88.0,8.9,5.0,4.7,Male,Tier 3,Fashion,Basic,UPI
+10344,35.0,12.0,40.0,4.7,47.38,1.4,Male,Tier 1,Grocery,Basic,Wallet
+10770,45.0,46.8,69.0,5.9,24.86,1.5,Male,Tier 2,Fashion,Gold,UPI
+10131,29.0,57.6,96.0,6.6,42.22,0.0,Female,Tier 3,Fashion,Basic,Debit Card
+10872,33.0,47.8,90.0,3.3,32.32,0.0,Male,Tier 2,Beauty,Platinum,UPI
+11124,45.0,42.8,57.0,12.8,18.02,3.0,Male,Tier 3,Fashion,Silver,Cash
+10088,54.0,84.7,36.0,2.6,76.18,4.6,Female,Tier 2,Fashion,Gold,UPI
+10331,32.0,83.2,,6.6,29.8,,Female,Tier 1,Home,Basic,UPI
+10467,,41.5,38.0,7.4,35.1,5.1,Female,Tier 1,Grocery,Silver,Debit Card
+10122,37.0,55.9,59.0,4.7,24.8,4.1,Male,Tier 2,Grocery,Silver,UPI
+11045,32.0,46.9,62.0,7.3,24.65,0.0,Female,Tier 2,Electronics,Basic,Debit Card
+11096,46.0,105.9,19.0,5.9,85.59,6.0,Female,Tier 2,Fashion,Basic,Debit Card
+11131,60.0,130.9,70.0,7.1,112.27,8.2,Female,Tier 1,Grocery,Silver,Cash
+10861,24.0,,41.0,4.4,61.01,1.1,Male,Tier 2,Electronics,Basic,UPI
+11127,46.0,70.2,48.0,4.8,61.98,5.1,Female,Tier 3,Fashion,Basic,Debit Card
