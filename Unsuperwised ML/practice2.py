@@ -1,5 +1,6 @@
 import pandas as pd
 from sklearn.preprocessing import StandardScaler,OneHotEncoder
+import numpy as np
 #load dataset
 data = pd.read_csv('Unsuperwised ML/practice2.csv')
 df = pd.DataFrame(data)
@@ -18,8 +19,11 @@ category_col = df[['gender' , 'city_tier','preferred_category','membership_type'
 
 scalor = StandardScaler()
 scaled_data = scalor.fit_transform(numeric_col)
-#print(scaled_data)
+print(scaled_data.shape)
 
-encoder = OneHotEncoder()
-encoded_data = encoder.fit_transform(category_col)
-#print(encoded_data)
+encoder = OneHotEncoder()#it return the sparse matrix we need to be convert into array using toarray() for themerge
+encoded_data = encoder.fit_transform(category_col).toarray()  
+print(encoded_data.shape)
+
+final_data = np.hstack((scaled_data,encoded_data))
+#print(final_data)
