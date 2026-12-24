@@ -128,15 +128,22 @@ pca_df_c = pd.DataFrame(pca_data_c,columns=['Row','Col'])
 # plt.grid(True)
 # plt.legend()
 # plt.show()
-# Understand customer groups
-category_columns = [
-    'gender',
-    'city_tier',
-    'preferred_category',
-    'membership_type',
-    'payment_method'
-]
 
-for col in category_columns:
-    print('\n', col)
-    print(pd.crosstab(df['Cluster'], df[col]))
+orig_df = final_df
+#print(orig_df)
+
+final_scaler = scalor.fit_transform(orig_df)
+print(final_scaler)
+
+temp = []
+for i in range(1,11):
+    fs = KMeans(n_clusters=i,random_state=42,n_init=10)
+    fs.fit(final_scaler)
+    temp.append(fs.inertia_)
+
+plt.plot(range(1,11),temp,marker = 'o')
+plt.xlabel('Rows')
+plt.ylabel('Columns')
+plt.title('Elbow plot')
+plt.legend()
+plt.show()
