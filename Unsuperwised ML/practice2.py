@@ -1,6 +1,10 @@
 import pandas as pd
 from sklearn.preprocessing import StandardScaler,OneHotEncoder
 import numpy as np
+from sklearn.cluster import KMeans
+import matplotlib.pyplot as plt
+from sklearn.decomposition import PCA
+
 #load dataset
 data = pd.read_csv('Unsuperwised ML/practice2.csv')
 df = pd.DataFrame(data)
@@ -19,11 +23,11 @@ category_col = df[['gender' , 'city_tier','preferred_category','membership_type'
 
 scalor = StandardScaler()
 scaled_data = scalor.fit_transform(numeric_col)
-print(scaled_data.shape)
+#print(scaled_data.shape)
 
 encoder = OneHotEncoder()#it return the sparse matrix we need to be convert into array using toarray() for themerge
 encoded_data = encoder.fit_transform(category_col).toarray()  
-print(encoded_data.shape)
+#print(encoded_data.shape)
 
 final_data = np.hstack((scaled_data,encoded_data))
 #print(final_data)
@@ -31,3 +35,108 @@ final_data = np.hstack((scaled_data,encoded_data))
 final_df = pd.DataFrame(final_data)
 final_df.dropna(inplace=True)
 
+#first we do for the numeric columns only 
+#thats why we use scaled_data
+
+#number of cluster 
+# temp = []
+# for i in range(1,11):
+#     cluster = KMeans(n_clusters=i,random_state=42,n_init=10)
+#     cluster.fit(scaled_data)
+#     temp.append(cluster.inertia_)
+
+#Elbow graph
+# plt.figure(figsize=(7,6))
+# plt.plot(range(1,11),temp,marker = 'o')
+# plt.xlabel('Number of cluster')
+# plt.ylabel('Temp value')
+# plt.title('Elbow Plot chart')
+# plt.show()
+
+#after see the graph we see the 4th number of cluster is decresing less value so we selected n_cluster  = 4
+
+cluster = KMeans(n_clusters=4,random_state=42,n_init=10)
+cluster.fit_predict(scaled_data)
+centroid = cluster.cluster_centers_
+
+
+pca = PCA(n_components=2)
+pca_data = pca.fit_transform(scaled_data)
+centroid_pca = pca.transform(centroid)
+pca_df = pd.DataFrame(pca_data,columns=['Row','Col'])
+
+#print(pca_df['Row'])
+#print(pca_df['Col'])
+
+# plt.scatter(pca_df['Row'],pca_df['Col'])
+# plt.xlabel('Rows')
+# plt.ylabel('Columns')
+# plt.title('Scattor Chart')
+# plt.show()
+
+
+#now i checked for the category columns
+
+# temp = []
+# for i in range(1,11):
+#     cluster = KMeans(n_clusters=i,random_state=42,n_init=10)
+#     cluster.fit(encoded_data)
+#     temp.append(cluster.inertia_)
+
+#Elbow graph
+# plt.figure(figsize=(7,6))
+# plt.plot(range(1,11),temp,marker = 'o')
+# plt.xlabel('Number of cluster')
+# plt.ylabel('Temp value')
+# plt.title('Elbow Plot chart for category')
+# plt.show()
+
+#we decide here n_cluster = 3
+cluster_c = KMeans(n_clusters=3,random_state=42,n_init=10)
+lables_cat = cluster_c.fit_predict(encoded_data)
+df['Cluster'] = lables_cat
+centroid_c = cluster_c.cluster_centers_
+
+pca_y = PCA(n_components=2)
+pca_data_c = pca_y.fit_transform(encoded_data)
+centroid_pca = pca_y.transform(centroid_c)
+pca_df_c = pd.DataFrame(pca_data_c,columns=['Row','Col'])
+
+#print(pca_df_c['Row'])
+#print(pca_df_c['Col'])
+
+
+
+# plt.figure(figsize=(5,4))
+# #plt.scatter(pca_df_c['Row'],pca_df_c['Col'])
+# plt.scatter(
+#     pca_data_c[:, 0],
+#     pca_data_c[:, 1],
+#     c=cluster_c.labels_
+# )
+# # Centroids
+# plt.scatter(
+#     centroid_pca[:, 0],
+#     centroid_pca[:, 1],
+#     color='red',
+#     marker='X',
+#     s=200,
+#     label='Centroids'
+# )
+# plt.xlabel('Rows')
+# plt.ylabel('Clumns')
+# plt.grid(True)
+# plt.legend()
+# plt.show()
+# Understand customer groups
+category_columns = [
+    'gender',
+    'city_tier',
+    'preferred_category',
+    'membership_type',
+    'payment_method'
+]
+
+for col in category_columns:
+    print('\n', col)
+    print(pd.crosstab(df['Cluster'], df[col]))
