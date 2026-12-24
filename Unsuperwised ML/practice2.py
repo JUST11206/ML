@@ -97,13 +97,13 @@ lables_cat = cluster_c.fit_predict(encoded_data)
 df['Cluster'] = lables_cat
 centroid_c = cluster_c.cluster_centers_
 
-pca_y = PCA(n_components=2)
-pca_data_c = pca_y.fit_transform(encoded_data)
-centroid_pca = pca_y.transform(centroid_c)
-pca_df_c = pd.DataFrame(pca_data_c,columns=['Row','Col'])
+# pca_y = PCA(n_components=2)
+# pca_data_c = pca_y.fit_transform(encoded_data)
+# centroid_pca = pca_y.transform(centroid_c)
+# pca_df_c = pd.DataFrame(pca_data_c,columns=['Row','Col'])
 
-#print(pca_df_c['Row'])
-#print(pca_df_c['Col'])
+# #print(pca_df_c['Row'])
+# #print(pca_df_c['Col'])
 
 
 
@@ -133,17 +133,32 @@ orig_df = final_df
 #print(orig_df)
 
 final_scaler = scalor.fit_transform(orig_df)
-print(final_scaler)
+#print(final_scaler)
 
-temp = []
-for i in range(1,11):
-    fs = KMeans(n_clusters=i,random_state=42,n_init=10)
-    fs.fit(final_scaler)
-    temp.append(fs.inertia_)
+# temp = []
+# for i in range(1,11):
+#     fs = KMeans(n_clusters=i,random_state=42,n_init=10)
+#     fs.fit(final_scaler)
+#     temp.append(fs.inertia_)
 
-plt.plot(range(1,11),temp,marker = 'o')
-plt.xlabel('Rows')
-plt.ylabel('Columns')
-plt.title('Elbow plot')
-plt.legend()
-plt.show()
+# plt.plot(range(1,11),temp,marker = 'o')
+# plt.xlabel('Rows')
+# plt.ylabel('Columns')
+# plt.title('Elbow plot')
+# plt.legend()
+# plt.show()
+
+#we get n = 3
+
+model = KMeans(n_clusters=3,random_state=42,n_init=10)
+res = model.fit_predict(final_scaler)
+df['Cluster_final'] = res
+centroid_final = model.cluster_centers_
+
+pca_final = PCA(n_components=2)
+pca_data_c = pca_final.fit_transform(final_scaler)
+centroid_pca_final = pca_final.transform(centroid_final)
+pca_final_df = pd.DataFrame(pca_data_c,columns=['Row','Col'])
+
+print(pca_final_df['Row'])
+print(pca_final_df['Col'])
