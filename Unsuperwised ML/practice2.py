@@ -160,5 +160,32 @@ pca_data_c = pca_final.fit_transform(final_scaler)
 centroid_pca_final = pca_final.transform(centroid_final)
 pca_final_df = pd.DataFrame(pca_data_c,columns=['Row','Col'])
 
-print(pca_final_df['Row'])
-print(pca_final_df['Col'])
+# print(pca_final_df['Row'])
+# print(pca_final_df['Col'])
+
+# Scatter plot
+plt.figure(figsize=(10, 6))
+
+plt.scatter(
+    pca_final_df['Row'],
+    pca_final_df['Col'],
+    c=df['Cluster_final'],
+    cmap='viridis',
+    s=40
+)
+
+# Plot centroids
+plt.scatter(
+    centroid_pca_final[:, 0],
+    centroid_pca_final[:, 1],
+    color='red',
+    marker='X',
+    s=200,
+    label='Centroids'
+)
+
+plt.xlabel('PCA 1')
+plt.ylabel('PCA 2')
+plt.title('KMeans Clustering with PCA')
+plt.legend()
+plt.show()
