@@ -60,7 +60,8 @@ def recommend_movie(movie_name, top_n=5):
 
         recommendations.append({
             "title": df.iloc[index]["title"],
-            "similarity": round(float(score), 3)
+            "similarity": round(float(score), 3),
+            "genres": df.iloc[index]["genres"]
         })
 
         if len(recommendations) == top_n:

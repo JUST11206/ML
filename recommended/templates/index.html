@@ -1,0 +1,95 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>MovieMind | Discover Movies</title>
+
+    <link rel="stylesheet"
+          href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+<body>
+
+    <header class="navbar">
+        <div class="logo">MOVIEMIND<span>.</span></div>
+
+        <nav>
+            <a href="#home">Home</a>
+            <a href="#recommendations">Discover</a>
+        </nav>
+
+        <div class="nav-label">AI MOVIE RECOMMENDER</div>
+    </header>
+
+
+    <main id="home">
+
+        <section class="hero">
+            <div class="hero-content">
+
+                <p class="eyebrow">YOUR PERSONAL MOVIE DISCOVERY ENGINE</p>
+
+                <h1>Find your next<br>
+                    <span>favourite movie.</span>
+                </h1>
+
+                <p class="hero-description">
+                    Search for a movie you love.
+                    Our recommendation engine will discover
+                    movies with similar genres and tags.
+                </p>
+
+                <div class="search-box">
+                    <input
+                        type="text"
+                        id="movieInput"
+                        placeholder="Try Toy Story, Jumanji..."
+                        autocomplete="off"
+                    >
+
+                    <button id="searchButton">Discover</button>
+                </div>
+
+                <p class="search-hint">
+                    Powered by Machine Learning · TF-IDF · Cosine Similarity
+                </p>
+
+            </div>
+        </section>
+
+
+        <section class="recommendation-section" id="recommendations">
+
+            <div class="section-heading">
+                <div>
+                    <p class="eyebrow">PERSONALIZED DISCOVERY</p>
+                    <h2 id="resultTitle">Discover similar movies</h2>
+                </div>
+
+                <span class="result-count" id="resultCount"></span>
+            </div>
+
+            <div id="message" class="message">
+                Search for a movie to see your recommendations.
+            </div>
+
+            <div id="movieGrid" class="movie-grid"></div>
+
+        </section>
+
+    </main>
+
+
+    <footer>
+        <div class="logo">MOVIEMIND<span>.</span></div>
+        <p>A student-built movie recommendation prototype.</p>
+    </footer>
+
+
+    <script src="{{ url_for('static', filename='script.js') }}"></script>
+
+</body>
+</html>
