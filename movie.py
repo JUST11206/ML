@@ -39,7 +39,7 @@ def recommend_movie(movie_name):
 
     scores = scores[1:4]
 
-    print(f"\nMovies recommended for {movie_name}:\n")
+    print(movie_name)
 
     for index, score in scores:
         print(df.iloc[index]["title"], "-", round(score, 3))
