@@ -25,8 +25,8 @@ async function searchMovies() {
     try {
 
         const response = await fetch(
-            `/api/recommend?movie=${encodeURIComponent(movie)}&limit=8`
-        );
+    `/api/recommend/movie?movie=${encodeURIComponent(movie)}&limit=8`
+);
 
         const data = await response.json();
 
