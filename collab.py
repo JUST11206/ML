@@ -1,5 +1,4 @@
 import pandas as pd
-import numpy as np
 
 data = pd.read_csv('recommended/data/ratings.csv')
 # print(data.head())
@@ -27,7 +26,23 @@ filled_matrix = matrix.fillna(0)
 # Calculate similarity between all users
 user_similarity = cosine_similarity(filled_matrix)
 
-print("Similarity Matrix Shape:", user_similarity.shape)
+print(user_similarity.shape)
 
 # Display similarity between first two users
-print("User 1 and User 2:", user_similarity[0][1])
+print(user_similarity[0][1])
+
+
+import numpy as np
+# Get similarity scores of User 1
+scores = user_similarity[0]
+
+# Sort user indexes by similarity
+similar_users = np.argsort(scores)[::-1]
+
+# Display top 5 similar users, excluding User 1
+for user_index in similar_users[1:4]:
+
+    print(
+        "User ID:", user_index + 1,
+        "Similarity:", scores[user_index]
+    )
